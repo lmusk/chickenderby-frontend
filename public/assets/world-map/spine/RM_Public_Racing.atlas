@@ -1,0 +1,38 @@
+RM_Public_Racing.png
+size:2028,1534
+filter:Linear,Linear
+pma:true
+BASE
+bounds:1122,497,1035,583
+offsets:1,7,1037,591
+rotate:90
+FX_1
+bounds:2,165,29,30
+offsets:5,3,38,36
+FX_1 copy 5
+bounds:1039,857,29,30
+offsets:5,3,38,36
+FX_2
+bounds:1766,1507,21,25
+offsets:1,2,24,28
+FX_2 copy 5
+bounds:1707,1417,21,25
+offsets:1,2,24,28
+L1
+bounds:1707,1444,57,88
+offsets:5,3,67,95
+L2
+bounds:2,197,73,96
+offsets:6,3,84,103
+glow_building
+bounds:2,889,1118,643
+offsets:17,25,1145,679
+ground
+bounds:2,295,1035,592
+offsets:1,1,1037,594
+lines base
+bounds:1039,2,987,493
+offsets:2,2,990,496
+particle_dot
+bounds:77,265,28,28
+offsets:3,3,34,34

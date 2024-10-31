@@ -1,0 +1,169 @@
+
+.pre-registration-land {
+  flex: 1;
+  background-color: white;
+  font-family: "Chyletoon-Condensed";
+}
+
+.pre-registration-land .pre-registration-land-wrap {
+  padding: 50px 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, var(--line-gradient-1) 0%, var(--line-gradient-2) 100%);
+}
+
+.pre-registration-land .pre-registration-land-wrap svg {
+  margin: auto;
+  display: block;
+}
+
+.pre-registration-land-logo {
+  width: 100%;
+  max-width: 300px;
+  margin: auto;
+  display: block;
+  margin-bottom: 40px !important;
+}
+
+.pre-registration-land h1 {
+  position: relative;
+  font-family: 'Chyletoon-Condensed';
+  color: var(--text-blue);
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.pre-registration-land h3 {
+  position: relative;
+  font-family: 'Roboto';
+  font-weight: 300;
+  color: var(--text-blue);
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.pre-registration-land p {
+  line-height: 28px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: var(--text);
+}
+
+.pre-registration-land a {
+  color: var(--text-blue);
+}
+
+.pre-registration-land .land-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.pre-registration-land .small-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.pre-registration-land .land-benefits .land-benefits-item {
+  width: 100%;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  color: var(--text);
+  background: var(--modal);
+  border-radius: 10px;
+  padding: 26px 30px;
+  box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  text-align: center;
+}
+
+.pre-registration-land .land-benefits .land-benefits-item img {
+  width: 48px;
+}
+
+.pre-registration-land .pre-registration-form {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 50px 0;
+}
+
+.pre-registration-land .pre-registration-form .pre-registration-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 0 30px;
+}
+
+.pre-registration-land .pre-registration-form .pre-registration-bottom p {
+  color: var(--text);
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  opacity: 0.5;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.pre-registration-land .pre-registration-form .pre-registration-bottom p.success {
+  color: var(--coin-mint-progress-bottom-color);
+}
+
+.pre-registration-land .pre-registration-form .pre-registration-bottom p.error {
+  color: red;
+}
+
+.pre-registration-land .pre-registration-form .register-btn {
+  width: 100%;
+  height: 60px;
+  background-color: #599EF8;
+  color: #FFF;
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.pre-registration-land .pre-registration-form .register-btn.disabled {
+  opacity: .65;
+  pointer-events: none;
+}
+
+.pre-registration-land .loot-img {
+  max-width: 200px;
+  width: 100%;
+  margin: auto;
+  display: block;
+}
+
+
+@media (max-width: 576px) {
+  .pre-registration-land p,
+  .pre-registration-land .land-benefits .land-benefits-item {
+    font-weight: bolder;
+  }
+
+}

@@ -1,0 +1,53 @@
+.animated-input-wrap {
+  max-width: unset;
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  border: 2px solid var(--coin-mint-switch-active);
+  background: var(--coin-mint-top-bg);
+  box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.25) inset;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+  position: relative;
+}
+
+.animated-input-wrap .animated-input-label {
+  font-family: 'Montserrat-Medium';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  color: var(--text);
+  text-align: center;
+  opacity: 0.5;
+  position: absolute;
+  width: calc(100% - 40px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.animated-input-wrap .animated-input-label.focused {
+  width: 130px;
+}
+
+.animated-input-wrap input {
+  margin-left: 130px;
+  text-align: left;
+  font-family: 'Roboto';
+  color: var(--text);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: transparent;
+  width: 100%;
+  outline: 0;
+  border: 0;
+  margin-right: 4px;
+}

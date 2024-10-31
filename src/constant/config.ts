@@ -1,0 +1,5 @@
+// 2 chickens per owner per race
+export const MAX_CHICKENS_PER_RACE = 2;
+export const MAX_CHECKENS_PER_FREE_RACE = 1;
+export const FIREBASE_KEY = 'BAc3wr5KClLRnICTFMu07YtfyAekAFsVi_kPpIlt0a1W3S4jS2rz0qzzNE5cCV_sljDpUdv7OJFJbrMtelfg5IQ';
+export const FIREBASE_NOTIFICATION_TOKEN = 'AAAAU_iCqkE:APA91bHC7TIOzoC6lwniLmmNqXjt3P9pSsJFT8Rfj_PmYumceVHChObsiA0P28NBdv0DRRY5FJbKpVOWRWjOj3DXBPIBdNS2gHSqk_ug32QhzmRS2VP-WDLy-kW0vM8ioqrDNgPI3-Zp';

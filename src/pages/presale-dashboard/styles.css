@@ -1,0 +1,293 @@
+.main-wrapper {
+  background-color: var(--track-ownership-bg);
+  color: #ffffff;
+  text-align: center;
+  padding: 30px;
+}
+.main-wrapper .presale-text-center {
+  font-family: "Chyletoon-Condensed";
+  font-size: 68px;
+  line-height: 68px;
+  letter-spacing: 1px;
+  color: var(--track-ownership-mobile-header);
+}
+.main-wrapper .wallet-addr-div {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  background-color: var(--table-btn);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 980px;
+  margin: auto;
+  height: 78px;
+}
+.main-wrapper .wallet-div {
+  text-decoration: underline;
+  text-decoration-skip-ink: auto;
+  color: var(--text) !important;
+  font-family: "Roboto";
+  letter-spacing: 1px;
+  font-size: 32px;
+  line-height: 37.5px;
+  font-weight: 400;
+}
+.main-wrapper .share-invite-div {
+  margin-bottom: 30px;
+  width: 744px;
+  margin: auto;
+  margin-top: 20px;
+}
+.main-wrapper .para-text {
+  color: var(--text);
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 22px;
+  letter-spacing: 1px;
+  color: var(--text);
+  line-height: 33px;
+}
+.main-wrapper .bonus-nft {
+  font-weight: bold;
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.main-wrapper .para-text-tba {
+  font-size: 42px;
+  font-family: "Chyletoon-Condensed";
+  margin-top: 62px;
+  margin-bottom: 62px;
+  color: var(--track-ownership-mobile-header);
+}
+.main-wrapper .share-invite {
+  border: 2px solid #1283ff;
+  border-radius: 20px;
+  padding: 10px;
+  margin-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.main-wrapper .share-invite-header {
+  color: var(--track-ownership-mobile-header);
+  background-color: var(--track-ownership-bg);
+  width: fit-content;
+  transform: translateY(-36px);
+  padding: 5px 30px;
+  font-family: "Chyletoon-Condensed";
+  font-size: 42px;
+  line-height: 42px;
+  letter-spacing: 1px;
+}
+.main-wrapper .share-text {
+  margin-bottom: 0px !important;
+  transform: translateY(-20px);
+  color: var(--text);
+  width: 55.05%;
+  margin: auto;
+  font-size: 22px;
+  font-family: "Roboto";
+  line-height: 33px;
+  font-weight: 300;
+  letter-spacing: 1px;
+  padding-bottom: 30px;
+  text-align: center;
+}
+.main-wrapper .spread-bawk-love {
+  display: flex;
+  width: 70%;
+  margin: auto;
+  justify-content: space-between;
+  transform: translateY(-5px);
+  padding-bottom: 30px;
+}
+.main-wrapper .bawk-one {
+  border: 1px solid var(--track-ownership-bg);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: var(--track-ownership-icon-bg);
+  border-radius: 12px;
+  width: 223px;
+  height: auto;
+  color: var(--text);
+  padding: 10px 20px 10px 20px;
+}
+.main-wrapper .bawk-one p{
+  margin-bottom: 0px;
+}
+.main-wrapper .liner {
+  height: 30px;
+  width: 2px;
+  border: 1px solid var(--track-ownership-mobile-header);
+}
+.main-wrapper .bridge-icon {
+  border: 1px solid #ffffff;
+  padding: 2px;
+}
+.main-wrapper .max-purchase {
+  text-transform: uppercase;
+  font-weight: 600 !important;
+  margin-bottom: 0px;
+}
+.main-wrapper .bwak-balance {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+.main-wrapper .bwak-balance span {
+  font-size: 18px;
+}
+.main-wrapper .bonus-text-tba {
+  margin-top: 60px;
+  font-family: "Chyletoon-Condensed";
+  font-size: 42px;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+.main-wrapper .nift-holder {
+  font-family: "Roboto";
+  margin-bottom: 0px;
+  color: var(--text);
+  font-size: 22px;
+  width: 744px;
+  margin: auto;
+  letter-spacing: 1px;
+  font-weight: 300;
+  line-height: 33px;
+  margin-top: 20px;
+}
+.main-wrapper .congrats {
+  font-size: 20px;
+}
+.main-wrapper .congrats-list {
+  font-size: 20px;
+  margin-left: 10px;
+}
+.main-wrapper .direct-contract {
+  font-size: 15px;
+}
+.main-wrapper .max-allocation {
+  font-size: 18px;
+  font-weight: 600;
+}
+.main-wrapper .pre-sale-usd {
+  text-transform: uppercase;
+}
+.main-wrapper .twitter-logo {
+  width: 30px;
+  height: 30px;
+}
+.main-wrapper .copy-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+.main-wrapper .bawk-one p {
+  letter-spacing: 1px;
+  margin-bottom: 0px;
+  font-family: "Roboto";
+  line-height: 32.81px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.main-wrapper .chick-img {
+  width: 693px;
+  height: 711px;
+  margin-bottom: 40px;
+}
+.main-wrapper .buy-button {
+  border: none;
+  width: 443px;
+  height: 78px;
+  border-radius: 12px;
+  background-color: #1283ff;
+  margin-top: 50px;
+  margin-bottom: 100px;
+  font-family: "Roboto";
+  font-weight: bolder;
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 600;
+}
+.main-wrapper .buy-button:hover{
+  background-color:#459EFF;
+  border: 4px solid #1283FF;
+}
+.main-wrapper .buy-button:active{
+  background: #7FBCFF;
+}
+.main-wrapper .bwak-text {
+  font-weight: 500;
+  font-family: "Roboto";
+  color: var(--text);
+}
+
+/* mobile respnsive */
+@media (min-width: 320px) and (max-width: 768px) {
+  .main-wrapper .chick-img {
+    width: 300px;
+    height: 309px;
+  }
+  .main-wrapper .presale-text-center {
+    font-size: 44px !important;
+  }
+  .main-wrapper .wallet-addr-div {
+    width: 300px !important;
+    height: 82px !important;
+    flex-wrap: wrap;
+  }
+  .main-wrapper .wallet-div {
+    font-size: 16px;
+    width: 231px;
+    word-wrap: break-word;
+  }
+  .main-wrapper .para-text {
+    font-size: 16px;
+  }
+  .main-wrapper .share-invite-div {
+    width: 240px;
+  }
+  .main-wrapper .para-text-tba {
+    font-size: 24px;
+  }
+  .main-wrapper .share-invite-header,
+  .main-wrapper .share-invite-header {
+    font-size: 24px;
+    padding: 5px 15px;
+  }
+  .main-wrapper .share-text {
+    font-size: 16px;
+  }
+  .main-wrapper .spread-bawk-love {
+    flex-direction: column;
+  }
+  .main-wrapper .bawk-one {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .main-wrapper .bawk-one p {
+    font-size: 17px;
+    font-weight: 800;
+  }
+  .main-wrapper .bonus-text-tba {
+    font-size: 24px;
+  }
+  .main-wrapper .nift-holder {
+    width: 80%;
+    font-size: 16px;
+    margin-top: 30px;
+  }
+  .main-wrapper .buy-button {
+    width: 300px;
+    height: 62px;
+    font-size: 19px;
+  }
+}

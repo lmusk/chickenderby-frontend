@@ -1,0 +1,251 @@
+{
+	"textures": [
+		{
+			"image": "sheet.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 302,
+				"h": 251
+			},
+			"scale": 0.15,
+			"frames": [
+				{
+					"filename": "RM_Public_Racing",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 155,
+						"h": 89
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 155,
+						"h": 89
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 155,
+						"h": 89
+					}
+				},
+				{
+					"filename": "RM_Stadium",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 104,
+						"h": 89
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 104,
+						"h": 89
+					},
+					"frame": {
+						"x": 1,
+						"y": 92,
+						"w": 104,
+						"h": 89
+					}
+				},
+				{
+					"filename": "RM_Chicken_Derby",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 137,
+						"h": 50
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 1,
+						"w": 137,
+						"h": 49
+					},
+					"frame": {
+						"x": 158,
+						"y": 1,
+						"w": 137,
+						"h": 49
+					}
+				},
+				{
+					"filename": "RM_Marketplace",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 77,
+						"h": 63
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 74,
+						"h": 63
+					},
+					"frame": {
+						"x": 1,
+						"y": 183,
+						"w": 74,
+						"h": 63
+					}
+				},
+				{
+					"filename": "RM_Metaverse",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 71,
+						"h": 79
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 71,
+						"h": 79
+					},
+					"frame": {
+						"x": 107,
+						"y": 92,
+						"w": 71,
+						"h": 79
+					}
+				},
+				{
+					"filename": "RM_Customization",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 69,
+						"h": 77
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 69,
+						"h": 77
+					},
+					"frame": {
+						"x": 107,
+						"y": 173,
+						"w": 69,
+						"h": 77
+					}
+				},
+				{
+					"filename": "RM_Fusion_lab",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 58,
+						"h": 74
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 58,
+						"h": 74
+					},
+					"frame": {
+						"x": 180,
+						"y": 52,
+						"w": 58,
+						"h": 74
+					}
+				},
+				{
+					"filename": "RM_Breeding",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 61,
+						"h": 58
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 61,
+						"h": 58
+					},
+					"frame": {
+						"x": 240,
+						"y": 52,
+						"w": 61,
+						"h": 58
+					}
+				},
+				{
+					"filename": "RM_Track Ownership",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 67,
+						"h": 65
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 67,
+						"h": 65
+					},
+					"frame": {
+						"x": 180,
+						"y": 128,
+						"w": 67,
+						"h": 65
+					}
+				},
+				{
+					"filename": "RM_Teams",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 54,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 54,
+						"h": 53
+					},
+					"frame": {
+						"x": 178,
+						"y": 195,
+						"w": 54,
+						"h": 53
+					}
+				},
+				{
+					"filename": "RM_Chickens",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 42,
+						"h": 42
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 42,
+						"h": 42
+					},
+					"frame": {
+						"x": 249,
+						"y": 112,
+						"w": 42,
+						"h": 42
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:6ee5c2d00fb3343d88e1cf46be09c7e7:9d0d2cb3462a689e24f62e68f6890a5a:9c44ecd7e9a522007eaff2949095bc1d$"
+	}
+}

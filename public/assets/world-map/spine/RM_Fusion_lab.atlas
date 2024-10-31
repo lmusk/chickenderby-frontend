@@ -1,0 +1,166 @@
+RM_Fusion_lab.png
+size:1586,523
+filter:Linear,Linear
+pma:true
+Bottom
+bounds:1172,17,173,199
+offsets:1,1,175,201
+Bottom  5
+bounds:1339,219,40,37
+offsets:1,1,42,39
+Bottom  6
+bounds:802,198,238,323
+offsets:1,1,240,325
+Bottom  7
+bounds:682,3,228,137
+offsets:1,1,230,139
+Bottom  8
+bounds:859,175,21,45
+offsets:1,1,23,47
+rotate:90
+Bottom  9
+bounds:912,4,192,258
+offsets:1,1,194,260
+rotate:90
+Bottom 2
+bounds:486,3,24,18
+offsets:1,1,26,20
+Bottom 4
+bounds:1381,175,81,178
+offsets:1,1,83,180
+rotate:90
+Bubbles
+bounds:1561,222,20,26
+offsets:1,1,22,28
+Bubbles 4
+bounds:1347,183,34,25
+offsets:1,1,36,27
+rotate:90
+Egg 2
+bounds:859,144,29,41
+offsets:1,1,31,43
+rotate:90
+Egg 3
+bounds:1223,222,28,41
+offsets:1,1,30,43
+rotate:90
+Egg 4
+bounds:1266,222,28,41
+offsets:1,1,30,43
+rotate:90
+Egg
+bounds:1266,222,28,41
+offsets:1,1,30,43
+rotate:90
+FX
+bounds:802,149,55,47
+offsets:2,2,59,50
+FX 10
+bounds:543,107,33,34
+offsets:1,1,35,37
+rotate:90
+FX 11
+bounds:580,12,9,8
+offsets:1,1,12,10
+rotate:90
+FX 12
+bounds:429,4,17,12
+offsets:1,1,19,14
+FX 13
+bounds:557,6,15,10
+offsets:1,1,17,12
+rotate:90
+FX 14
+bounds:1561,200,20,20
+offsets:1,1,22,22
+FX 15
+bounds:2,2,198,103
+offsets:4,4,207,110
+FX 16
+bounds:434,23,175,82
+offsets:1,2,179,86
+FX 2
+bounds:410,2,17,14
+offsets:1,1,19,17
+FX 3
+bounds:579,111,30,29
+offsets:3,3,37,35
+FX 4
+bounds:1515,262,26,28
+offsets:3,3,33,34
+FX 5
+bounds:1515,455,69,66
+offsets:5,5,79,74
+FX 6
+bounds:202,7,98,90
+offsets:1,1,100,92
+rotate:90
+FX 7
+bounds:512,3,18,17
+offsets:4,4,26,25
+rotate:90
+FX 8
+bounds:531,5,24,16
+offsets:2,2,28,21
+FX 9
+bounds:294,8,97,49
+offsets:6,6,108,59
+rotate:90
+Right
+bounds:1515,292,55,56
+offsets:1,1,57,58
+rotate:90
+Signboard
+bounds:1347,27,146,108
+offsets:1,1,148,110
+rotate:90
+Top
+bounds:1339,258,174,263
+offsets:1,2,189,266
+Top 2
+bounds:345,8,42,97
+offsets:1,1,44,99
+Top 4
+bounds:1457,33,72,140
+offsets:1,1,74,142
+Top 5
+bounds:1561,250,23,40
+offsets:1,1,25,42
+Top 6
+bounds:1042,218,179,303
+offsets:1,1,181,305
+Top 7
+bounds:611,2,69,138
+offsets:1,1,71,140
+Top 8
+bounds:448,3,18,36
+offsets:1,1,20,38
+rotate:90
+Top 9
+bounds:1223,252,114,269
+offsets:1,1,116,271
+bubbles 2
+bounds:389,2,14,19
+offsets:1,1,16,21
+rotate:90
+bubbles 3
+bounds:569,6,9,15
+offsets:1,1,11,17
+chicken
+bounds:1515,349,61,104
+offsets:1,1,63,106
+glow_building
+bounds:2,107,414,539
+offsets:9,9,432,557
+rotate:90
+left
+bounds:389,18,87,43
+offsets:1,1,89,45
+rotate:90
+particle_dot
+bounds:1309,222,28,28
+offsets:3,3,34,34
+shadow
+bounds:543,142,379,257
+offsets:1,1,381,268
+rotate:90

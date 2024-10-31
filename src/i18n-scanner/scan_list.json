@@ -1,0 +1,310 @@
+[
+  {
+    "src": "src/components/chickenFilters.tsx",
+    "path": "COMPONENTS.CHICKEN_FILTERS"
+  },
+  {
+    "src": "src/components/pagination/index.tsx",
+    "path": "COMPONENTS.PAGINATION"
+  },
+  {
+    "src": "src/components/tournaments.tsx",
+    "path": "COMPONENTS.TOURNAMENTS"
+  },
+  {
+    "src": "src/components/chickenTable.tsx",
+    "path": "COMPONENTS.CHICKEN_TABLE"
+  },
+  {
+    "src": "src/contexts/basicAuth.tsx",
+    "path": "CONTEXT.BASIC_AUTH"
+  },
+  {
+    "src": "src/contexts/validation.tsx",
+    "path": "ERROR"
+  },
+  {
+    "src": "src/contexts/enterRace.tsx",
+    "path": "CONTEXT.ENTER_RACE"
+  },
+  {
+    "src": "src/contexts/language.tsx",
+    "path": "CONTEXT.LANGUAGE"
+  },
+  {
+    "src": "src/contexts/metamask.tsx",
+    "path": "CONTEXT.METAMASK"
+  },
+  {
+    "src": "src/contexts/theme.tsx",
+    "path": "CONTEXT.THEME"
+  },
+  {
+    "src": "src/contexts/marketplace.tsx",
+    "path": "CONTEXT.MARKETPLACE"
+  },
+  {
+    "src": "src/modals/bridgeModal.tsx",
+    "path": "MODALS.BRIDGE_MODAL"
+  },
+  {
+    "src": "src/modals/changeCoopName.tsx",
+    "path": "MODALS.CHANGE_COOP_NAME"
+  },
+  {
+    "src": "src/modals/changeUserName.tsx",
+    "path": "MODALS.CHANGE_USER_NAME"
+  },
+  {
+    "src": "src/modals/chickenFilterModal.tsx",
+    "path": "MODALS.CHICKEN_FILTER_MODAL"
+  },
+  {
+    "src": "src/modals/fusionChickenFilterModal.tsx",
+    "path": "MODALS.FUSION_CHICKEN_FILTER_MODAL"
+  },
+  {
+    "src": "src/modals/chooseAccount.tsx",
+    "path": "MODALS.CHOOSE_ACCOUNT"
+  },
+  {
+    "src": "src/modals/confirmTermsOfService.tsx",
+    "path": "MODALS.TERMS_CONFIRM_MODAL"
+  },
+  {
+    "src": "src/modals/coopFilterModal.tsx",
+    "path": "MODALS.COOP_FILTER_MODAL"
+  },
+  {
+    "src": "src/modals/clothingFilterModal.tsx",
+    "path": "MODALS.CLOTHING_FILTER_MODAL"
+  },
+  {
+    "src": "src/modals/filterModal.tsx",
+    "path": "MODALS.FILTER_MODAL"
+  },
+  {
+    "src": "src/modals/landMintComplete.tsx",
+    "path": "MODALS.LAND_MINT_COMPLETE"
+  },
+  {
+    "src": "src/modals/landMintConfirmation.tsx",
+    "path": "MODALS.LAND_MINT_CONFIRMATION"
+  },
+  {
+    "src": "src/modals/selectChicken.tsx",
+    "path": "MODALS.SELECT_CHICKEN"
+  },
+  {
+    "src": "src/modals/clothingChickens.tsx",
+    "path": "MODALS.CLOTHING_CHICKENS"
+  },
+  {
+    "src": "src/modals/transactionComplete.tsx",
+    "path": "MODALS.TRANSACTION_COMPLETE"
+  },
+  {
+    "src": "src/modals/transactionConfirmation.tsx",
+    "path": "MODALS.TRANSACTION_CONFIRMATION"
+  },
+  {
+    "src": "src/modals/updateChickenName.tsx",
+    "path": "MODALS.UPDATE_CHICKEN_NAME"
+  },
+  {
+    "src": "src/modals/viewChicken.tsx",
+    "path": "MODALS.VIEW_CHICKEN"
+  },
+  {
+    "src": "src/pages/chickenDetails/chickenRaces.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.CHICKEN_RACES"
+  },
+  {
+    "src": "src/pages/chickenDetails/tradeOffers.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.TRADE_OFFERS"
+  },
+  {
+    "src": "src/pages/chickenDetails/tradeActivities.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.TRADE_ACTIVITIES"
+  },
+  {
+    "src": "src/pages/chickenDetails/index.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.INDEX"
+  },
+  {
+    "src": "src/pages/chickenDetails/chickenWearables/index.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.WEARABLES"
+  },
+  {
+    "src": "src/pages/chickenDetails/chickenWearables/chickenWearableTable.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.WEARABLES"
+  },
+  {
+    "src": "src/pages/chickenDetails/seasonBadges.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.SEASON_BADGES"
+  },
+  {
+    "src": "src/pages/chickenDetails/tournamentBadges.tsx",
+    "path": "PAGES.CHICKEN_DETAILS.TOURNAMENT_BADGES"
+  },
+  {
+    "src": "src/pages/chickens.tsx",
+    "path": "PAGES.MY_CHICKENS"
+  },
+  {
+    "src": "src/pages/clothings.tsx",
+    "path": "PAGES.MY_CLOTHINGS"
+  },
+  {
+    "src": "src/pages/coops/Chicken.tsx",
+    "path": "PAGES.MY_COOP.CHICKEN"
+  },
+  {
+    "src": "src/pages/coops/CoopBox.tsx",
+    "path": "PAGES.MY_COOP.COOP_BOX"
+  },
+  {
+    "src": "src/pages/coops/index.tsx",
+    "path": "PAGES.MY_COOP.INDEX"
+  },
+  {
+    "src": "src/pages/footer.tsx",
+    "path": "PAGES.FOOTER"
+  },
+  {
+    "src": "src/pages/header.tsx",
+    "path": "PAGES.HEADER"
+  },
+  {
+    "src": "src/pages/home.tsx",
+    "path": "PAGES.HOME"
+  },
+  {
+    "src": "src/pages/index.tsx",
+    "path": "PAGES.INDEX"
+  },
+  {
+    "src": "src/pages/lands/lands.tsx",
+    "path": "PAGES.MY_LANDS"
+  },
+  {
+    "src": "src/pages/lands/mintLand.tsx",
+    "path": "PAGES.MINT_LAND"
+  },
+  {
+    "src": "src/pages/serumMint.tsx",
+    "path": "PAGES.MINT_SERUM"
+  },
+  {
+    "src": "src/pages/raceDetails.tsx",
+    "path": "PAGES.RACE_DETAILS"
+  },
+  {
+    "src": "src/pages/races/index.tsx",
+    "path": "PAGES.RACES.INDEX"
+  },
+  {
+    "src": "src/pages/races/openRaces.tsx",
+    "path": "PAGES.RACES.OPEN_RACES"
+  },
+  {
+    "src": "src/pages/races/results.tsx",
+    "path": "PAGES.RACES.RESULTS"
+  },
+  {
+    "src": "src/pages/races/scheduled.tsx",
+    "path": "PAGES.RACES.SCHEDULED"
+  },
+  {
+    "src": "src/pages/races/tournaments.tsx",
+    "path": "PAGES.RACES.TOURNAMENTS"
+  },
+  {
+    "src": "src/pages/races/seasons.tsx",
+    "path": "PAGES.RACES.SEASONS"
+  },
+  {
+    "src": "src/pages/tournament/augustusAugur.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/creamOfTheCrop/creamCropMaster.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/creamOfTheCrop/creamCropRankings.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/creamOfTheCrop/index.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/dailyDouble.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/homeRunHitters.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/streakingChickens.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/cutTheMustard.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/flocksCheerleaderCharge.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/tournament/index.tsx",
+    "path": "PAGES.TOURNAMENT"
+  },
+  {
+    "src": "src/pages/season.tsx",
+    "path": "PAGES.SEASON"
+  },
+  {
+    "src": "src/pages/marketplace/index.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/markets/tradeOffers/index.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/markets/tradeOffers/receivedOffers.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/markets/tradeOffers/madeOffers.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/tradePreferences.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/listing/index.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/listing/chicken.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/markets/index.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/markets/chickens.tsx",
+    "path": "PAGES.MARKETPLACE"
+  },
+  {
+    "src": "src/pages/marketplace/markets/activities.tsx",
+    "path": "PAGES.MARKETPLACE"
+  }
+]

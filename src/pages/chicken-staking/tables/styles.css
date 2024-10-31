@@ -1,0 +1,108 @@
+.bawk-staking-table {
+  text-align: right;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.bawk-staking-table thead {
+  display: none;
+}
+
+.bawk-staking-table tbody tr {
+  background-color: black;
+}
+
+.bawk-staking-table tbody tr td {
+  vertical-align: middle;
+}
+
+.bawk-staking-table tbody tr h4,
+.bawk-staking-table tbody tr h5 {
+  color: white;
+  white-space: nowrap;
+}
+
+.bawk-staking-table tbody tr p {
+  color: #666666;
+  margin-bottom: 2px;
+  white-space: nowrap;
+}
+
+.bawk-staking-table .temp-image {
+  width: 120px;
+  background-color: #666666;
+  height: 80px;
+  margin-right: 10px;
+}
+
+.bawk-staking-table .column-name {
+  text-align: left;
+  display: flex;
+  align-items: center;
+}
+
+.bawk-staking-table .edit-stake {
+  text-align: left;
+}
+
+.bawk-staking-table .edit-stake-wrap {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 3px;
+  text-align: left;
+}
+
+.bawk-staking-table .edit-stake-wrap i {
+  font-size: 20px;
+}
+
+.bawk-staking-table .edit-stake-wrap input {
+  border: 0;
+  background: transparent;
+  outline: 0;
+  border: 0;
+  width: 60px;
+  color: #666666;
+  text-align: right;
+  font-size: 18px;
+}
+
+.bawk-staking-table .edit-stake-wrap input::placeholder {
+  color: #666666;
+  opacity: 1; /* Firefox */
+}
+
+.bawk-staking-table .edit-stake-wrap input::-ms-input-placeholder { /* Edge 12-18 */
+  color: #666666;
+}
+
+.bawk-staking-table .edit-stake-wrap .add-max-btn {
+  background-color: #494949;
+  white-space: nowrap;
+  color: white;
+  font-weight: bold;
+  padding: 5px;
+  cursor: pointer;
+}
+
+
+.bawk-staking-table-footer h5 {
+  color: white;
+  text-align: right;
+}
+
+.bawk-staking-table-footer p {
+  color: #666666;
+  margin-bottom: 2px;
+  text-align: right;
+}
+
+.bawk-staking-table-footer .update-btn {
+  cursor: pointer;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto  ;
+  background-color: #c0761d;
+  width: fit-content;
+  padding: 10px 20px;
+}

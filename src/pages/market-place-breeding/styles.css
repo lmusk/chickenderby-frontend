@@ -1,0 +1,483 @@
+.market-pl-wrapper{
+  background-color: var(--track-ownership-bg);
+  height: max-content;
+}
+.market-pl-wrapper .chicken-sale-text{
+  color: #FFF;
+}
+.market-pl-wrapper .market-place-image-div{
+  background: url("../../assets/images/marketPlaceBreeding/marketbg.png");
+  height: 327px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.market-pl-wrapper .chicken-sale-text{
+  font-family: "Chyletoon-Condensed";
+font-size: 42px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+letter-spacing: 1px;
+padding-top: 74px;
+}
+.market-pl-wrapper .photo-finish-div{
+  width: 504px;
+  height: 72px;
+}
+.market-pl-wrapper .photo-finish-text{
+  margin-bottom: 0px;
+  color: #FFF;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 13px;
+  line-height: 24px;
+  letter-spacing: 1px;
+}
+.market-pl-wrapper .racing-tabs{
+  width: 432px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.market-pl-wrapper .btn-marketplace{
+  height: 47px;
+  border-radius: 6px;
+  border: 1px solid #1D3953;
+  background: #162431;
+  color: #FFF;
+  padding: 0px 20px;
+}
+.market-pl-wrapper .btn-marketplace img{
+  margin-left: 5px;
+}
+.market-pl-wrapper .search-div-wrapper{
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.market-pl-wrapper .search-div{
+  width: 360px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  border: 1px solid #1E3C58;
+  background: #162431;
+}
+.market-pl-wrapper .search-div input{
+  background: transparent;
+  width: 170px;
+  border: none;
+  height: 47px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+  color: #728EAC;
+}
+.market-pl-wrapper .search-div input:focus{
+  outline: none;
+}
+.market-pl-wrapper .search-div input::placeholder{
+  color: #728EAC;
+}
+
+.market-pl-wrapper .search-div button{
+background: transparent;
+border: none;
+height: inherit;
+}
+.market-pl-wrapper .filter-a2z-div{
+  width: 325px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.market-pl-wrapper .filter-a2z-div button{
+  width: 106px;
+  background: #D84F50;
+  border-radius: 6px;
+  padding: 10px 30px 10px 30px;
+  color: #FFF;
+  border: 1px solid transparent;
+  font-family: 'Roboto';
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 1px;
+}
+.market-pl-wrapper .filter-a2z-div button:hover{
+  border: 1px solid #DF8A8A;
+  background: #D84F50;
+}
+.market-pl-wrapper .filter-a2z-div button:active{
+  border: 1px solid #D84F50;
+  background: #DF8A8A;
+}
+.chicken-profile-model .chicken-profile-modal-header{
+  border-bottom: none;
+}
+.market-pl-wrapper .a2z-div{
+  width: 199px;
+  height: 47px;
+  border: 1px solid #1E3C58;
+  background: #162431;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 6px;
+  padding-left: 10px;
+}
+.market-pl-wrapper .a2z-div input{
+  width: 80%;
+  background: transparent;
+  border: none;
+ color: #728EAC;
+ font-family: 'Roboto';
+ font-weight: 600;
+ font-size: 14px;
+ line-height: 21px;
+ letter-spacing: 1px;
+}
+.market-pl-wrapper .a2z-div input::placeholder{
+ color: #728EAC;
+}
+.market-pl-wrapper .a2z-div input:focus{
+  outline: none;
+}
+.market-pl-wrapper .a2z-div .a2z-btn{
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border-left : 1px solid #728EAC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  border-radius: 0px;
+}
+.market-pl-wrapper .chick-card-wrapper{
+  width: 23.79%;
+  height: 395px;
+  border: 1px solid #1283FF;
+  border-radius: 12px;
+  position: relative;
+  margin-bottom: 20px;
+}
+.market-pl-wrapper .chick-card-img{
+  width: 100%;
+  height: 205px;
+}
+.market-pl-wrapper .chick-card-img img{
+  width: 100%;
+  height: 100%;
+}
+.market-pl-wrapper .market-pl-card-details{
+  color: var(--text);
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 5px;
+  padding-bottom: 15px;
+}
+.market-pl-wrapper .chick-crd-header{
+  color: #459EFF;
+font-family: 'Roboto';
+font-size: 18px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+letter-spacing: 1px;
+border-bottom: 1px solid #459EFF;
+padding-bottom: 5px;
+margin-bottom: 10px;
+margin-top: 6px;
+}
+.market-pl-wrapper .chick-crd-digit-val{
+  font-family: 'Roboto';
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 21px;
+letter-spacing: 1px;
+margin-bottom: 10px;
+}
+.market-pl-wrapper .chick-crd-digit-val span{
+  font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: 18px;
+color: #728EAC;
+margin-left: 3px;
+}
+.market-pl-wrapper .lakenvelder-text-div{
+  font-family: 'Roboto';
+font-size: 14px;
+font-weight: 500;
+line-height: 21px;
+letter-spacing: 1px;
+margin-bottom: 10px;
+}
+.market-pl-wrapper .lakenvelder-text-div span{
+  border-left: 1px solid #459EFF;
+  border-right: 1px solid #459EFF;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.market-pl-wrapper .owner-text-div{
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 1px;
+  color: #728EAC;
+  margin-bottom: 5px;
+}
+.market-pl-wrapper .owner-text-div a{
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  letter-spacing: 1px;
+  margin-left: 5px;
+  color: #459EFF;
+  text-decoration: underline;
+}
+.market-pl-wrapper p{
+  margin-bottom: 0px;
+}
+.market-pl-card-details button{
+  width: 100%;
+  height: 40px;
+  padding: 10px 0px 10px 0px;
+  background: #1283FF;
+  border: none;
+  color: var(--text);
+  border-radius: 6px;
+  font-family: 'Roboto';
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 1px;
+  color: #A7D1FF;
+  font-weight: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.market-pl-card-details button span{
+  color: #FFF;
+  margin-left: 10px;
+  margin-right: 5px;
+}
+.market-pl-wrapper .card-label-div{
+  position: absolute;
+  left: 0;
+  top: 10px;
+}
+.market-pl-wrapper .card-label-sec-div{
+  position: absolute;
+  top: 0;
+  right: 20px;
+  padding: 10px;
+}
+.market-pl-wrapper .ready-2-race-text{
+  width: 125px;
+  border-radius: 0px 12px 12px 0px;
+  padding: 10px;
+  background: #4FD87E;
+  font-family: 'Roboto';
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 16.41px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: var(--text);
+  text-transform: capitalize;
+}
+.market-pl-wrapper .hen-text{
+  font-family: 'Roboto';
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 16.41px;
+  letter-spacing: 1px;
+  color: var(--text);
+  width: 66px;
+  height: 36px;
+  border-radius: 0px 12px 12px 0px;
+  padding: 10px;
+  background: #D84FC2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+.market-pl-wrapper .hen-text img{
+  margin-right: 5px;
+}
+.market-pl-wrapper .card-label-sec-div{
+  background: #4FD87E;
+  border-radius: 0px 0px 12px 12px;
+  width: 30px;
+  height: 36px;
+  color: var(--text);
+  font-family: 'Roboto';
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 16.41px;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.market-pl-wrapper .market-pl-img-div .container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+@media (min-width:320px) and (max-width:768px) {
+.market-pl-wrapper .market-place-image-div{
+ background-size: cover;
+ width: 100%;
+ height: max-content;
+}
+.market-pl-wrapper .search-div-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  height: max-content;
+  width: 100%;
+}
+.market-pl-wrapper .chick-card-wrapper {
+ width: 48.33%;
+ height: 220px;
+}
+.market-pl-wrapper .ready-2-race-text {
+ color: #FFF;
+ width: 66px;
+ height: 15px;
+ font-size: 6px;
+ line-height: 9.38px;
+ padding: 1px;
+}
+.market-pl-wrapper .hen-text {
+width: 52px;
+height: 15px;
+padding: 4px 5px 4px 5px;
+font-size: 7px;
+color: #FFF;
+line-height: 9.38px;
+}
+.market-pl-wrapper .hen-text img {
+width: 8.36px;
+height: 8.36px;
+}
+.market-pl-wrapper .card-label-sec-div{
+  color: #FFF;
+  font-size: 8px;
+  line-height: 9.38px;
+  height: 17px;
+  width: 15px;
+}
+.market-pl-wrapper .chick-card-img {
+ height: 44.09%;
+}
+.market-pl-wrapper .chick-card-img img{
+  border-top-right-radius: 9px;
+  border-top-left-radius: 9px;
+}
+.market-pl-wrapper .chick-crd-header {
+font-size: 12px;
+margin-bottom: 5px;
+}
+.market-pl-wrapper .chick-crd-digit-val{
+  font-size: 9px;
+  line-height: 13.5px;
+  margin-bottom: 5px;
+}
+.market-pl-wrapper .chick-crd-digit-val span {
+  font-size: 8px;
+  line-height: 12px;
+}
+.market-pl-wrapper .lakenvelder-text-div{
+  font-size: 9px;
+  line-height: 13.5px;
+  margin-bottom: 5px;
+}
+.market-pl-wrapper .lakenvelder-text-div span {
+margin-left: 5px;
+margin-right: 5px;
+padding-left: 5px;
+padding-right: 5px;
+}
+.market-pl-wrapper .owner-text-div {
+font-size: 8px;
+line-height: 12px;
+margin-bottom: 5px;
+}
+.market-pl-wrapper .owner-text-div a {
+font-size: 9px;
+line-height: 13.5px;
+}
+.market-pl-card-details button{
+  width: 100%;
+  height: 23px;
+  font-size: 8px;
+  line-height: 12px;
+  padding: 10px 0px 10px 0px ;
+}
+.market-pl-wrapper .owner-text-div button img{
+  width: 13px;
+  height: 13px;
+}
+.market-pl-wrapper .photo-finish-text{
+  width: 100%;
+}
+.market-pl-wrapper .photo-finish-div {
+ width: 100%;
+}
+.market-pl-wrapper .racing-tabs{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  height: fit-content;
+}
+.market-pl-wrapper .btn-marketplace{
+  margin-bottom: 5px;
+}
+.market-pl-wrapper .search-div {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.market-pl-wrapper .filter-a2z-div {
+ width: 100%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ margin-top: 10px;
+ margin-bottom: 10px;
+ height: max-content;
+}
+.market-pl-wrapper .a2z-div {
+ width: 100%;
+ height: 47px;
+}
+.market-pl-wrapper .filter-a2z-div button {
+ width: 100%;
+ height: 47px;
+ margin-top: 10px;
+}
+}
+

@@ -1,0 +1,19 @@
+.chicken-stats {
+  overflow: hidden;
+}
+
+.chicken-stats .chicken-stats-header {
+  cursor: pointer;
+  position: relative;
+  width: 100%;
+  padding: 15px 20px;
+}
+
+.chicken-stats .chicken-stats-header .chicken-stats-title {
+  font-size: 18px;
+  color: var(--text);
+}
+
+.chicken-stats .chicken-stats-container {
+  height: 300px;
+}

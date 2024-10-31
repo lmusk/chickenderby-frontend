@@ -1,0 +1,57 @@
+.trade-section{
+  padding-top: 50px;
+  padding-bottom: 50px;
+  width: 100%;
+}
+.table-box-trade{
+  padding-top: 0px;
+  overflow: hidden;
+}
+
+.table-box-trade .table tr td {
+  padding: 12px 20px !important;
+}
+.total-trade{
+  background: var(--modal);
+  border: 1px solid #DD5859;
+  box-sizing: border-box;
+  border-radius: 9px;
+  max-width: 350px;
+  margin: auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-around;
+  margin-bottom: 50px;
+}
+.border-left{
+  border-left: 1px solid #eee;
+  min-height: 80px;
+}
+.total-trade div h5{
+  font-size: 16px;
+  color: var(--text);
+  margin-bottom: 0;
+}
+.total-trade div h2{
+  font-weight: 500;
+  font-size: 34px;
+  margin-top: 10px;
+  font-family: 'Montserrat-Medium';
+  color: #449EFF;
+}
+
+.offer-buttons .btn {
+  width: 40px;
+  height: 40px;
+  color: white;
+}
+
+.offer-buttons .btn-accept {
+  background-color: #449EFF;
+}
+
+.offer-buttons .btn-cancel {
+  background-color: #DD5859;
+}

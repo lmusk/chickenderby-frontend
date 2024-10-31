@@ -1,0 +1,435 @@
+.jewels-sale-container {
+  padding: 20px 0 50px;
+  /* background: url("../../../assets/images/jewels/jewelsbg.png"); */
+  background-size: 100% 100%;
+  background-position: center;
+  flex: 1;
+}
+
+.jewels-sale-container h1 {
+  position: relative;
+  font-family: "Chyletoon-Condensed";
+  color: #fff;
+  margin-top: 35px;
+  font-size: 68px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  text-align: center;
+  line-height: 68px;
+}
+
+.jewels-sale-container p {
+  line-height: 28px;
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 20px;
+  color: var(--text);
+  margin-bottom: 0;
+}
+
+.jewels-sale {
+  width: 100%;
+  border-radius: 30px;
+  overflow: hidden;
+  margin: auto;
+  padding: 0px 20px 10px 25px;
+  background-color: transparent !important;
+}
+
+.jewels-sale .title {
+  font-family: "Chyletoon-Condensed";
+  color: var(--text-blue);
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.jewels-sale .coin-wrap {
+  background: var(--jewel-input-bg);
+  border-radius: 10px;
+  padding: 19px 20px 20px 25px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+.jewels-sale .coin-wrap p {
+  text-transform: capitalize;
+  font-family: "Roboto";
+  font-weight: 400;
+  line-height: 25.78px;
+  letter-spacing: 1px;
+  font-size: 22px;
+}
+.jewels-sale .ml-1 {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+.jewels-sale-container .balance,
+.jewels-sale-container .max {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 19px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+.jewels-sale-container .max {
+  color: #1283ff;
+}
+.jewels-sale-container .ml-21 {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 18px !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 1px;
+}
+
+.jewels-sale .jewels-sale-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.jewels-sale .jewels-sale-wrap .switch {
+  position: absolute;
+  background: var(--coin-mint-bottom-bg);
+  border: 4px solid var(--coin-mint-top-bg);
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  color: var(--text);
+}
+
+.jewels-sale .coin-wrap .coin-input-wrap {
+  display: flex;
+  width: 100%;
+}
+
+.jewels-sale .coin-wrap .coin-input-wrap input {
+  flex: 1;
+  width: 0;
+  text-align: left;
+  font-family: "Roboto";
+  color: var(--text);
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 49.22px;
+  background: transparent;
+  width: 100%;
+  outline: 0;
+  letter-spacing: 1px;
+  border: 0;
+  margin-right: 4px;
+  border-radius: 4px;
+  padding: 5px;
+}
+.jewels-sale .coin-wrap .coin-input-wrap input::placeholder {
+  color: var(--text);
+}
+
+.jewels-sale .coin-wrap .coin-input-wrap .currency-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jewels-sale .coin-wrap .balance-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.jewels-sale .coin-wrap .balance-wrap .max {
+  font-family: "Roboto";
+  cursor: pointer;
+  font-size: 16px;
+  color: #449eff;
+  padding: 0 5px;
+}
+
+.jewels-pills-wrapper {
+  width: 700px;
+  height: 442px;
+  margin: auto;
+  background-color: var(--jewel-bg);
+  border-radius: 20px;
+  padding-top: 20px;
+}
+.jewels-sale-container .nav-tabs {
+  width: 95%;
+  height: 47px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: between;
+  border-bottom: none;
+  flex-wrap: nowrap;
+}
+.mobile-jewels-div {
+  display: none;
+}
+
+.jewels-sale-container .nav-tabs .nav-link {
+  width: 330px;
+  border-radius: 12px;
+  border: none;
+  background-color: var(--track-ownership-icon-bg);
+  color: var(--text);
+  font-family: "Roboto";
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 25.78px;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+.jewels-sale-container .nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+  background-color: #1283ff;
+  color: #fff;
+}
+.jewels-sale-container .youPay-div {
+  width: 95%;
+  margin: auto;
+  height: 129px;
+  border-radius: 12px;
+  background-color: var(--track-ownership-icon-bg);
+  padding: 19px 20px 20px 25px;
+  margin-bottom: 20px;
+}
+.jewels-sale-container .youPay-div p {
+  margin-bottom: 0px;
+}
+.jewels-sale-container .val-Usdt-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.jewels-sale-container .upay-text {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 25.78px;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+.jewels-sale-container .zero-text {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 49.22px;
+  letter-spacing: 1px;
+}
+.jewels-sale-container .val-Usdt-div input {
+  background: transparent;
+  width: 100px;
+  border: none;
+  outline: none;
+  color: var(--text);
+}
+.jewels-sale-container .usdt-text {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 25.78px;
+  letter-spacing: 1px;
+  text-align: end;
+}
+.jewels-sale-container .usdt-bal {
+  color: val(--text);
+  text-align: center;
+  font-family: Roboto;
+  font-size: 19px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+.jewels-sale-container .usdt-bal text {
+  margin-left: 10px;
+}
+.jewels-sale-container .usdt-bal span {
+  color: #1283ff;
+  margin-left: 10px;
+}
+.jewels-sale-container .jewels-buy-btn {
+  background: #1283ff;
+  border: none;
+  width: 100%;
+  height: 53px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  text-align: center;
+  color: #fff;
+  font-family: "Roboto";
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 33px;
+  letter-spacing: 1px;
+  font-size: 19px;
+}
+
+.jewels-sale-container .fund-your-photo-div {
+  width: 441px;
+  margin: auto;
+  margin-top: 50px;
+}
+.jewels-sale-container .Fund-text {
+  font-family: "Chyletoon-Condensed";
+  font-weight: 400px;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+.jewels-sale-container .always-derby,
+.jewels-sale-container .derby-any-time {
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 19px;
+  line-height: 28.5px;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+
+.jewels-modal .modal-content {
+  background: #2d455f;
+  text-align: center;
+  border-radius: 20px;
+  border: none;
+  position: relative;
+}
+.modal.show .jewels-modal.modal-dialog {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.jewels-modal .modal-content .modal-body p {
+  color: #fff;
+}
+.jewels-modal .modal-body {
+  padding: 0px;
+}
+.enough-jewels {
+  font-family: "Chyletoon-Condensed";
+  font-size: 42px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin-top: 30px;
+}
+.jewels-text {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 25.78px;
+  letter-spacing: 1px;
+}
+.jewels-text img {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.jewels-sale-container .always-derby,
+.jewels-sale-container .derby-any-time {
+  line-height: 28.5px;
+  text-align: center;
+}
+
+@media (min-width: 320px) and (max-width: 768px) {
+  .jewels-sale-container h1 {
+    font-size: 44px;
+    color: var(--track-ownership-mobile-header);
+  }
+  .jewels-pills-wrapper {
+    width: 95%;
+    margin: auto;
+  }
+  .jewels-sale-container .nav-item {
+    width: 50%;
+  }
+  .jewels-sale-container .nav-tabs .nav-link {
+    width: 100%;
+    font-size: 15px;
+  }
+  .jewels-sale-container {
+    background-image: none;
+    /* background: var(--track-ownership-bg); */
+    padding: 20px 0px 28px;
+  }
+  .mobile-jewels-div {
+    display: block;
+    width: 100%;
+  }
+  .mobile-jewels-div img {
+    width: 100%;
+  }
+
+  .jewels-sale-container .upay-text {
+    font-size: 19px;
+  }
+  .jewels-sale-container .zero-text {
+    font-size: 32px;
+  }
+  .jewels-sale-container .usdt-text {
+    font-size: 16px;
+  }
+  .jewels-sale-container .usdt-bal {
+    font-size: 14px;
+  }
+  .jewels-sale-container .val-Usdt-div {
+    margin-top: 10px;
+  }
+  .jewels-sale-container .fund-your-photo-div {
+    width: 60%;
+    margin: auto;
+    margin-top: 70px;
+  }
+  .jewels-sale-container .Fund-text {
+    margin-bottom: 0px;
+    text-align: center;
+    font-size: 22px;
+    line-height: 33px;
+  }
+  .jewels-sale-container .always-derby,
+  .jewels-sale-container .derby-any-time {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .enough-jewels {
+    font-size: 32px;
+    margin-top: 30px;
+  }
+  .jewels-text {
+    font-size: 16px;
+    line-height: 18.75px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 20px;
+  }
+}

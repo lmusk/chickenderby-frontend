@@ -1,0 +1,268 @@
+.chicken-staking-guide {
+  /* background: var(--bg-primary); */
+}
+
+.chicken-staking-guide .logo {
+  max-width: 300px;
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+
+.chicken-staking-guide .chicken-staking-big-title {
+  color: var(--chicken-staking-title);
+  font-family: 'Chyletoon-Condensed';
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 63px;
+  letter-spacing: 1px;
+  margin-top: 20px;
+}
+
+.chicken-staking-guide .chicken-staking-big-description {
+  color: var(--text);
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 33px;
+  letter-spacing: 1px;
+  max-width: 1060px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chicken-staking-guide .stats-container {
+  border-radius: 40px;
+  background: var(--chicken-staking-bg-secondary);
+  padding-bottom: 20px;
+  max-width: 1180px;
+  margin-top: 16px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.chicken-staking-guide .stats-label {
+  color: var(--text);
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 33px;
+  letter-spacing: 1px;
+  margin-top: 16px;
+}
+
+.chicken-staking-guide .stats-value {
+  color: var(--text);
+  font-family: 'Roboto';
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 33px;
+  letter-spacing: 1px;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.chicken-staking-guide .stats-value img {
+  width: 22px;
+}
+
+.chicken-staking-guide .stake-switch {
+  position: relative;
+  border-radius: 12px;
+  background: var(--chicken-staking-bg-secondary);
+  margin-top: 20px;
+}
+
+.chicken-staking-guide .stake-switch .selected-box {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  left: 0;
+  border-radius: 12px;
+  background-color: var(--chicken-staking-switch-active);
+  z-index: 1;
+  transition: left 0.2s linear;
+}
+
+.chicken-staking-guide .stake-switch .selected-box.right {
+  left: calc(50%);
+}
+
+.chicken-staking-guide .stake-switch .switch-item {
+  color: var(--text);
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 22px;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  flex: 1 0 auto;
+  height: 100%;
+  padding: 10px 0;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.chicken-staking-guide .stake-switch .switch-item.selected {
+  color: white;
+}
+
+.chicken-staking-guide .select-group {
+  margin: 25px 0;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.chicken-staking-guide .select-group .select-btn {
+  color: var(--text);
+  padding: 10px 30px;
+  border-radius: 12px;
+  background: var(--chicken-staking-bg-secondary);
+  border: 1px solid var(--chicken-staking-bg-secondary);
+  cursor: pointer;
+  font-family: 'Roboto';
+  font-weight: 300;
+}
+
+.chicken-staking-guide .select-group .select-btn:not(.disabled):hover {
+  border: 1px solid var(--chicken-staking-switch-active);
+}
+
+.chicken-staking-guide .select-group .v-divider {
+  width: 2px;
+  height: 40px;
+  border-radius: 20px;
+  background: var(--chicken-staking-divider);
+}
+
+.chicken-staking-guide .select-group .selected-count {
+  color: var(--text);
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+}
+
+.chicken-staking-guide .race-card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.chicken-staking-guide .racecard-wrapper {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #1283ff;
+  position: relative;
+  overflow: hidden;
+  background-color: #162431;
+  cursor: pointer;
+}
+
+.chicken-staking-guide .race-card-img-div {
+  width: 100%;
+  aspect-ratio: 330 / 290;
+  overflow: hidden;
+}
+
+.chicken-staking-guide .race-card-img-div .chicken-image .lazy-load-image-loaded {
+  transform: translateY(-20px);
+}
+
+.chicken-staking-guide .race-card-img-div .chicken-image svg {
+  transform: translateY(-20px);
+}
+
+.chicken-staking-guide .card-details-div {
+  padding: 10px;
+}
+
+.chicken-staking-guide .card-headdr {
+  font-family: "Roboto";
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+  color: #459eff;
+}
+
+.chicken-staking-guide .racecard-wrapper .check-round {
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  width: 24px;
+  height: 24px;
+}
+
+.chicken-staking-guide .chicken-message-container {
+  border-radius: 20px;
+  border: 1px solid var(--chicken-staking-switch-active);
+  background: var(--chicken-staking-bg-secondary);
+  color: var(--text);
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  padding: 50px 0;
+}
+
+@media (max-width: 576px) {
+  .chicken-staking-guide .chicken-staking-big-title {
+    font-family: "Chyletoon-Condensed";
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .chicken-staking-guide .chicken-staking-big-description {
+    font-size: 16px;
+  }
+
+  .chicken-staking-guide .stats-container {
+    border-radius: 12px;
+    margin: 16px 0 0 0;
+    padding-bottom: 15px;
+  }
+
+  .chicken-staking-guide .stats-label, .chicken-staking-guide .stats-value {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .chicken-staking-guide .stake-switch .switch-item {
+    font-size: 16px;
+  }
+
+  .chicken-staking-guide .select-group {
+    margin: 25px 0;
+  }
+
+  .chicken-staking-guide .chicken-message-container {
+    border-radius: 12px;
+    font-size: 16px;
+    padding: 20px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .chicken-staking-guide .race-card-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 767px) and (max-width: 1199px) {
+  .chicken-staking-guide .race-card-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

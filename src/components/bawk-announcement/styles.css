@@ -1,0 +1,41 @@
+.bawk-sales-announce {
+  font-size: 33px;
+  line-height: 49.5px;
+  text-align: center;
+  padding: 5px 20px;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F8EB52;
+  gap: 10px;
+}
+
+.bawk-sales-announce.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.bawk-sales-announce .add-to-calendar-container {
+  margin-bottom: 5px;
+}
+
+.bawk-sales-announce .add-to-calendar-container > div > svg path {
+  stroke: black;
+}
+
+.bawk-sales-announce .add-to-calendar-container .calendar-item-container {
+  width: 175px;
+  left: inherit;
+  right: 0;
+}
+
+@media (max-width: 900px) {
+  .bawk-sales-announce {
+    height: 40px;
+    font-size: 13px;
+  }
+}

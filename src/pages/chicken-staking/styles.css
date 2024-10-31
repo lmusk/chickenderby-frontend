@@ -1,0 +1,12 @@
+.chicken-staking-container {
+  flex: 1;
+  /* background-color: var(--bg-primary); */
+  text-align: center;
+  padding: 16px 90px;
+}
+
+@media (max-width: 576px) {
+  .chicken-staking-container {
+    padding: 16px 8px;
+  }
+}

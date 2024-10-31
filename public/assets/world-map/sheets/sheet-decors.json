@@ -1,0 +1,251 @@
+{
+	"textures": [
+		{
+			"image": "sheet-decors.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 837,
+				"h": 508
+			},
+			"scale": 0.87,
+			"frames": [
+				{
+					"filename": "RM_4",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 362,
+						"h": 292
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 362,
+						"h": 292
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 362,
+						"h": 292
+					}
+				},
+				{
+					"filename": "RM_Talents_BG",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 379,
+						"h": 206
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 379,
+						"h": 206
+					},
+					"frame": {
+						"x": 1,
+						"y": 295,
+						"w": 379,
+						"h": 206
+					}
+				},
+				{
+					"filename": "RM_Tree_1",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 168,
+						"h": 258
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 168,
+						"h": 258
+					},
+					"frame": {
+						"x": 365,
+						"y": 1,
+						"w": 168,
+						"h": 258
+					}
+				},
+				{
+					"filename": "RM_3",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 204,
+						"h": 154
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 204,
+						"h": 154
+					},
+					"frame": {
+						"x": 382,
+						"y": 261,
+						"w": 204,
+						"h": 154
+					}
+				},
+				{
+					"filename": "RM_2",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 143,
+						"h": 256
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 143,
+						"h": 256
+					},
+					"frame": {
+						"x": 535,
+						"y": 1,
+						"w": 143,
+						"h": 256
+					}
+				},
+				{
+					"filename": "RM_5",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 165,
+						"h": 248
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 165,
+						"h": 248
+					},
+					"frame": {
+						"x": 588,
+						"y": 259,
+						"w": 165,
+						"h": 248
+					}
+				},
+				{
+					"filename": "RM_1",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 164,
+						"h": 124
+					},
+					"spriteSourceSize": {
+						"x": 5,
+						"y": 0,
+						"w": 156,
+						"h": 124
+					},
+					"frame": {
+						"x": 680,
+						"y": 1,
+						"w": 156,
+						"h": 124
+					}
+				},
+				{
+					"filename": "Button",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 74,
+						"h": 75
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 74,
+						"h": 75
+					},
+					"frame": {
+						"x": 755,
+						"y": 127,
+						"w": 74,
+						"h": 75
+					}
+				},
+				{
+					"filename": "Zoom_In_icon",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 41,
+						"h": 42
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 41,
+						"h": 42
+					},
+					"frame": {
+						"x": 680,
+						"y": 204,
+						"w": 41,
+						"h": 42
+					}
+				},
+				{
+					"filename": "RM_6",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 45,
+						"h": 73
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 45,
+						"h": 73
+					},
+					"frame": {
+						"x": 680,
+						"y": 127,
+						"w": 45,
+						"h": 73
+					}
+				},
+				{
+					"filename": "Zoom_Out_icon",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 38,
+						"h": 41
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 38,
+						"h": 41
+					},
+					"frame": {
+						"x": 723,
+						"y": 204,
+						"w": 38,
+						"h": 41
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:7889dc0451a92b5cce0d8da9b2803f5e:dee55bcea820ee1d27cf2bc6dc615012:1d49745c2b1b337c37587dc5adb2f9c7$"
+	}
+}

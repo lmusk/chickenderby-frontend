@@ -1,0 +1,261 @@
+
+.race-filter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.race-filter-container .race-filter-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.race-filter-container .race-filter-top .my-chickens-and-total,
+.race-filter-container .race-filter-top .filter-buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.race-filter-container .race-filter-top .navbar-toggler {
+  display: none;
+}
+
+.race-filter-container .race-filter-top .race-filter-toggles {
+  flex: 1;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.race-filter-container .my-chickens-toggle {
+  display: flex;
+  align-items: center;
+}
+
+.race-filter-container .my-chickens-toggle .switch {
+  width: 60px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.race-filter-container .my-chickens-toggle .switch .switch-label {
+  width: 49px;
+  height: 24px;
+  background-color: var(--race-line);
+}
+
+.race-filter-container .my-chickens-toggle .switch .switch-handle {
+  width: 24px;
+  height: 24px;
+  background: #728EAC;
+  border-radius: 12px;
+  top: 0px;
+  left: 0;
+}
+
+.race-filter-container .my-chickens-toggle .switch-input:checked~.switch-handle {
+  background-color: #FFF;
+  left: 26px;
+}
+
+.race-filter-container .my-chickens-toggle .switch-input:checked~.switch-label {
+  background-color: #459EFF;
+}
+
+.race-filter-container .my-chickens-toggle .switch .switch-handle::before {
+  content: none;
+}
+
+.race-filter-container .my-chickens-toggle .label {
+  font-size: 18px;
+  color: var(--text);
+  font-weight: 300;
+}
+
+.race-filter-container .filter-button-wrap {
+  position: relative;
+}
+
+.race-filter-container .race-filter-modal {
+  max-width: 532px;
+  width: calc(100vw - 20px);
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  z-index: 10;
+  display: none;
+}
+
+.race-filter-container .race-filter-modal.open {
+  display: block;
+}
+
+.race-filter-container  .race-filter-modal-header {
+  padding: 20px 30px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #11202E;
+  color: white;
+}
+
+.race-filter-container .race-filter-modal-header svg {
+  cursor: pointer;
+}
+
+.race-filter-container .race-filter-modal-body {
+  background-color: var(--race-modal-bg);
+  padding: 30px;
+  border-radius: 0px 0px 12px 12px;
+  text-align: left;
+}
+
+.race-filter-container .race-filter-modal-body .form-group label {
+  font-size: 18px;
+  color: white;
+  font-weight: 300;
+}
+
+.race-filter-container .race-filter-modal-body .form-group .text-dark {
+  color: white !important;
+}
+
+.race-filter-container .race-filter-modal-body .form-control {
+  border-radius: 6px;
+  border: 2px solid #728EAC;
+  height: 40px;
+  background-color: transparent !important;
+  color: white !important;
+  font-size: 14px;
+}
+
+.race-filter-container .race-filter-modal-body input::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #728EAC !important;
+  opacity: 1; /* Firefox */
+}
+
+.race-filter-container .race-filter-modal-body .btn-reset {
+  margin-top: 20px;
+  background: #D84F50;
+  width: 100%;
+}
+
+.race-filter-container .race-filter-modal-body .btn-filter {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.race-filter-container .filter-items {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.race-filter-container .filter-items .filter-item {
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  border: 1px solid #1E3C58;
+  background: var(--race-bg);
+  padding: 10px 14px;
+  color: var(--race-text-gray);
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.race-filter-container .filter-items .filter-item .selected-text {
+  color: #459EFF;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.race-filter-container .filter-items .filter-item svg {
+  cursor: pointer;
+}
+
+.race-filter-container .filter-items .filter-item svg path {
+  stroke: #4297F2;
+}
+
+.race-filter-container .filter-items .btn-clear-all {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.race-filter-container .total-results {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.race-filter-container .total-results .total-item {
+  display: flex;
+  padding: 10px 30px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+  background: var(--race-bg);
+  font-size: 18px;
+  color: var(--race-text-light);
+}
+
+.race-filter-container .total-results .total-item span {
+  color: #459EFF;
+}
+
+@media (max-width: 991px) {
+  .race-filter-container .race-filter-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .race-filter-container .race-filter-top .my-chickens-and-total,
+  .race-filter-container .race-filter-top .filter-buttons {
+    width: 100%;
+  }
+
+  .race-filter-container .race-filter-top .filter-buttons .btn,
+  .race-filter-container .race-filter-top .filter-buttons .filter-button-wrap {
+    width: calc(50% - 10px);
+  }
+
+  .race-filter-container .race-filter-top .filter-buttons .filter-button-wrap .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .race-filter-container .race-filter-top .my-chickens-and-total {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .race-filter-container .race-filter-top .my-chickens-and-total .total-results {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .race-filter-container .race-filter-top .my-chickens-and-total .total-results .total-item {
+    flex: 1;
+    width: 100%;
+  }
+
+  .race-filter-container .race-filter-top .navbar-toggler {
+    display: block;
+    padding-left: 0;
+  }
+
+  .races-container .race-menu {
+    padding: 0 !important;
+    margin: 0;
+    border: 0;
+  }
+}

@@ -1,0 +1,66 @@
+RM_Marketplace.png
+size:1305,495
+filter:Linear,Linear
+pma:true
+BASE
+bounds:556,76,479,417
+offsets:1,1,483,419
+FX1
+bounds:765,40,34,34
+offsets:4,4,43,42
+FX1 copy 2
+bounds:866,48,26,26
+offsets:4,3,34,33
+FX1 copy 4
+bounds:894,48,26,26
+offsets:4,3,34,33
+FX1 copy 7
+bounds:922,48,26,26
+offsets:4,3,34,33
+FX2
+bounds:801,44,33,30
+offsets:1,1,36,33
+FX2 copy 2
+bounds:979,48,26,24
+offsets:1,1,29,27
+rotate:90
+FX2 copy 4
+bounds:950,27,26,24
+offsets:1,1,29,27
+rotate:90
+FX2 copy 7
+bounds:976,22,26,24
+offsets:1,1,29,27
+H1
+bounds:1004,27,19,10
+offsets:1,1,21,12
+rotate:90
+H2
+bounds:1005,57,20,8
+offsets:1,1,22,10
+H3
+bounds:1005,67,7,22
+offsets:2,2,11,26
+rotate:90
+L1
+bounds:703,20,60,54
+offsets:7,4,73,62
+L2
+bounds:950,55,27,19
+offsets:3,4,32,25
+glow_building
+bounds:2,2,552,491
+offsets:23,22,597,535
+particle_dot
+bounds:836,46,28,28
+offsets:3,3,34,34
+shadow
+bounds:1037,22,471,266
+offsets:6,4,517,286
+rotate:90
+signboard1
+bounds:634,14,67,60
+offsets:1,1,69,62
+signboard2
+bounds:556,4,76,70
+offsets:2,2,80,74

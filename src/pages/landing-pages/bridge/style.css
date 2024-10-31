@@ -1,0 +1,58 @@
+
+.bridge-eth {
+  flex: 1;
+  background-color: white;
+  font-family: "Chyletoon-Condensed";
+}
+
+.bridge-eth .bridge-eth-wrap {
+  padding: 50px 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, var(--line-gradient-1) 0%, var(--line-gradient-2) 100%);
+}
+
+.bridge-eth h1 {
+  position: relative;
+  font-family: 'Chyletoon-Condensed';
+  color: var(--text-blue);
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.bridge-eth iframe {
+  border: 0px;
+  border-radius: 10px;
+  height: 500px;
+  box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+  margin: auto;
+  display: block;
+}
+
+.bridge-eth p {
+  line-height: 28px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: var(--text);
+}
+
+.bridge-eth .buy-eth-btn {
+  background: #449EFF !important;
+  border-radius: 7px;
+  padding: 10px 50px !important;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  color: #fff !important;
+  margin: 0 10px;
+  cursor: pointer;
+  margin: auto;
+  display: block;
+  width: fit-content;
+}

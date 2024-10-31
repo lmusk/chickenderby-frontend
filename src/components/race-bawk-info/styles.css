@@ -1,0 +1,74 @@
+.race-bawk-info-container {
+  position: relative;
+  display: flex;
+}
+
+.race-bawk-info-container svg {
+  cursor: pointer;
+}
+
+.race-bawk-info-modal-overlay {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999;
+}
+
+.race-bawk-info-modal {
+  position: absolute;
+  border-radius: 12px 12px 0px 12px;
+  background: #2D455F;
+  width: 300px;
+  height: 120px;
+  padding: 12px;
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  flex-shrink: 0;
+  bottom: 22px;
+  right: 0;
+  z-index: 1000;
+}
+
+.race-bawk-info-modal.bottom {
+  top: 26px;
+  bottom: inherit;
+}
+
+.race-bawk-info-modal.show {
+  display: flex;
+}
+
+.race-bawk-info-header {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 16px;
+  color: #D6EAFF;
+  /* border-bottom: 1px solid #728EAC; */
+  width: 100%;
+  text-align: left;
+  padding-bottom: 5px;
+}
+
+.race-bawk-info-text {
+  color: white;
+  font-size: 16px;
+  text-align: left;
+  font-weight: 300;
+  white-space: break-spaces;
+}
+
+.race-bawk-info-text img {
+  width: 20px;
+}
+
+@media (max-width: 576px) {
+  .race-bawk-info-modal {
+    width: calc(100vw - 40px);
+    max-width: 300px;
+    transform: translateX(50%);
+  }
+}

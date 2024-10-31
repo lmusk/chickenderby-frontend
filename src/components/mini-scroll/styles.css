@@ -1,0 +1,47 @@
+.mini-scroll-container {
+  display: none;
+  align-items: center;
+  gap: 20px;
+  color: var(--mini-scroll);
+  text-align: center;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 150%; /* 24px */
+  letter-spacing: 1px;
+  margin: 20px 0;
+  color: white;
+}
+
+.mini-scroll-container.show {
+  display: flex;
+}
+
+.mini-scroll-container .scroll-thumb {
+  overflow: auto;
+  flex: 1;
+}
+
+.mini-scroll-container .scroll-thumb {
+  flex: 1;
+  overflow: auto;
+  cursor: pointer;
+  position: relative;
+}
+
+.mini-scroll-container .scroll-thumb::-webkit-scrollbar {
+  height: 4px;
+}
+
+/* Track */
+.mini-scroll-container .scroll-thumb::-webkit-scrollbar-track {
+  background: var(--mini-scroll);
+  border-radius: 10px;
+}
+
+/* Handle */
+.mini-scroll-container .scroll-thumb::-webkit-scrollbar-thumb {
+  background: #459EFF;
+  border-radius: 10px;
+}

@@ -1,0 +1,242 @@
+.races-tab-wrapper{
+  margin-top: 40px;
+  color: var(--text);
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 32px;
+  border-radius: 12px;
+  height: 1200px;
+  overflow: scroll;
+}
+.races-tab-wrapper::-webkit-scrollbar{
+  display: none;
+}
+.races-tab-wrapper .loader-div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+.races-tab-wrapper .loader-div img{
+  width: 30px;
+  height: 30px;
+}
+.races-tab-wrapper .no-race-history{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: fit-content;
+  padding: 10px;
+}
+.races-tab-wrapper .no-race-history p{
+  font-family: "Roboto";
+  color: var(--packing-order-text-color);
+}
+.races-tab-wrapper p{
+  margin-bottom: 0px;
+}
+.races-tab-wrapper .daily-pass-comp{
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--daily-pass-bg);
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--races-tab-bg);
+  margin-bottom: 20px;
+}
+.races-tab-wrapper .position-div{
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.races-tab-wrapper .position_text{
+ font-family: 'Roboto';
+ font-weight: 500;
+ font-size: 18px;
+ line-height: 27px;
+ letter-spacing: 1px;
+ display: flex;
+ align-items: center;
+ justify-content: flex-end;
+ color: var(--daily-pass-text-color);
+}
+.races-tab-wrapper .position_text div{
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: var(--packing-button-bg);
+  font-size: 24px;
+  line-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  color: #459EFF;
+}
+.races-tab-wrapper .winnings-text{
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+  text-align: end;
+ color: var(--daily-pass-text-color);
+}
+.races-tab-wrapper .winnings-text span{
+color: #459EFF;
+margin-left: 10px;
+}
+
+.races-tab-wrapper .daily-pass-copy-div{
+ font-family: 'Roboto';
+ font-size: 18px;
+ font-weight: 600;
+ line-height: 27px;
+ letter-spacing: 1px;
+ display: flex;
+ align-items: center;
+ justify-content: flex-start;
+ height: 39px;
+ width: 530px;
+ color: var(--daily-pass-text-color);
+}
+.races-tab-wrapper .chicken-copy-div ,.races-tab-wrapper .chicken-date-time-div{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 10px;
+}
+.races-tab-wrapper .chicken-time-divider{
+  width: 1px;
+  height: 20px;
+  border-radius: 10px;
+  background: #728EAC;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+.races-tab-wrapper .daily-pass-text{
+  margin-right: 10px;
+}
+.races-tab-wrapper .chicken-pecking-div{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+  margin-top: 15px;
+ color: var(--packing-order-text-color);
+
+}
+
+.races-tab-wrapper .copy-icon {
+  cursor: pointer;
+}
+
+.races-tab-wrapper .chicken-divider{
+  width: 1px;
+  height: 20px;
+  border-radius: 10px;
+  background: #728EAC;
+}
+.races-tab-wrapper .chicken-A-text{
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--packing-button-bg);
+  font-family: "Roboto";
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 28.5px;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #459EFF;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+.races-tab-wrapper .chicken-distance-div{
+  padding: 3px 10px;
+  border-radius: 6px;
+  padding: 0px 10px 0px 10px;
+  background: var(--packing-button-bg);
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 28.5px;
+  letter-spacing: 1px;
+  color: #459EFF;
+  margin-left: 10px;
+}
+.races-tab-wrapper .position-divider-div{
+  display: none;
+}
+.races-tab-wrapper .pecking-text-div{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@media(min-width:320px) and (max-width:768px){
+  .races-tab-wrapper .daily-pass-comp {
+  padding: 30px 16px 30px 16px;
+  /* flex-direction: column;
+  height: fit-content;
+  text-align: start;
+  justify-content: flex-start; */
+  flex-direction: column;
+  height: fit-content;
+  }
+  .races-tab-wrapper .daily-pass-copy-div {
+    flex-direction: column;
+    width: fit-content;
+    height: fit-content;
+    align-items: flex-start;
+  }
+  .races-tab-wrapper .chicken-date-time-div {
+  margin-top: 5px;
+  }
+  .races-tab-wrapper .chicken-pecking-div {
+   flex-direction: column;
+   align-items: flex-start;
+   height: max-content;
+   width: fit-content;
+  }
+  .races-tab-wrapper .chicken-divider{
+    display: none;
+  }
+  .races-tab-wrapper .pecking-text-div{
+    display: flex;
+    height: max-content;
+  }
+  .races-tab-wrapper .daily-pass-pecking-order-div{
+    height: fit-content;
+  }
+  .races-tab-wrapper .position-div {
+   width: 100%;
+   align-items: start;
+   height: 73px;
+   border-top: 2px solid #728EAC;
+   margin-top: 20px;
+   padding-top: 10px;
+  }
+  .races-tab-wrapper .daily-pass-pecking-order-div {
+    width: 100%;
+  }
+  .races-tab-wrapper .pecking-text-div p{
+  font-size: 18px;
+  margin-right: 10px;
+
+  }
+  .races-tab-wrapper .pecking-text-div{
+    margin-bottom: 15px;
+  }
+  .races-tab-wrapper .winnings-text {
+margin-top: 10px;
+  }
+}

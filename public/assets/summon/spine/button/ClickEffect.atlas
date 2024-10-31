@@ -1,0 +1,10 @@
+ClickEffect.png
+size:446,150
+filter:Linear,Linear
+pma:true
+Images/ClickEffect/ClickEffect_1
+bounds:2,2,146,146
+Images/ClickEffect/ClickEffect_2
+bounds:150,2,146,146
+Images/ClickEffect/ClickEffect_3
+bounds:298,2,146,146

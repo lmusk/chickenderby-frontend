@@ -1,0 +1,35 @@
+.capacity-container {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}
+
+.capacity-text {
+  font-weight: 300;
+  color: white;
+}
+
+.capacity-progress {
+  position: relative;
+  margin-left: 11px;
+  width: 120px;
+  height: 12px;
+  flex-shrink: 0;
+  border-radius: 30px;
+  border: 0.5px solid white;
+  box-sizing: border-box;
+}
+
+.capacity-progress-bar-wrap {
+  background-color: #A0CEFF;
+  height: 6px;
+  width: 114px;
+  margin: 2px;
+  border-radius: 3px;
+}
+
+.capacity-progress-bar {
+  height: 6px;
+  background-color: #459EFF;
+  border-radius: 3px;
+}

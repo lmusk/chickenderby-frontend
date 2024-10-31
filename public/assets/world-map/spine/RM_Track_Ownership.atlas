@@ -1,0 +1,87 @@
+RM_Track_Ownership.png
+size:1222,452
+filter:Linear,Linear
+pma:true
+BASE
+bounds:508,116,334,419
+offsets:1,1,336,421
+rotate:90
+BASE_Stadium
+bounds:508,10,104,149
+offsets:7,6,128,156
+rotate:90
+Lamp
+bounds:1195,117,32,25
+offsets:1,1,34,27
+rotate:90
+Lamp copy
+bounds:1199,206,8,46
+offsets:1,1,10,48
+Lamp copy 2
+bounds:1195,90,21,25
+offsets:1,1,23,27
+LampFX
+bounds:924,37,45,52
+offsets:2,3,48,56
+rotate:90
+Sadow
+bounds:929,84,366,200
+offsets:41,4,448,236
+rotate:90
+StadiumFX
+bounds:889,42,36,31
+offsets:3,3,41,36
+rotate:90
+StadiumFX2
+bounds:1165,2,19,17
+offsets:1,1,22,19
+banner1_FX
+bounds:1131,254,196,89
+offsets:1,1,198,91
+rotate:90
+banner1_FX copy
+bounds:1186,12,10,7
+offsets:1,1,12,9
+banner1_FX copy2
+bounds:764,30,84,123
+offsets:1,1,87,126
+rotate:90
+building_glow
+bounds:2,8,442,504
+offsets:23,22,488,550
+rotate:90
+columnFX
+bounds:764,2,26,46
+offsets:1,1,28,48
+rotate:90
+column_BASE
+bounds:1131,151,66,101
+offsets:6,1,73,103
+flag
+bounds:1029,41,41,73
+offsets:1,1,43,75
+rotate:90
+flag copy
+bounds:1131,87,62,62
+offsets:1,1,64,64
+flag copy 2
+bounds:1165,21,54,64
+offsets:1,1,56,66
+flag copy 3
+bounds:1131,10,32,75
+offsets:1,1,34,77
+flagFX1
+bounds:978,39,43,49
+offsets:2,2,47,52
+rotate:90
+flagFX2
+bounds:889,80,34,33
+offsets:2,3,39,38
+rotate:90
+light_FX
+bounds:659,15,99,103
+offsets:15,14,131,135
+rotate:90
+particle_dot
+bounds:889,12,28,28
+offsets:3,3,34,34

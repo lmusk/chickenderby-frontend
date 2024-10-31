@@ -1,0 +1,829 @@
+.chicken-profile-wrapper {
+  background: var(--track-ownership-bg);
+  color: var(--text);
+  flex: 1;
+}
+.chicken-profile-wrapper p {
+  margin-bottom: 0px;
+}
+
+.chicken-profile-wrapper .chicken-info{
+  display: flex;
+  flex: 1;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.chicken-profile-wrapper .chicken-profile-image-div {
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 0;
+  padding-bottom: 80px;
+}
+
+.chicken-profile-wrapper .chicken-profile-image-div::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: linear-gradient(
+      180deg,
+      rgba(17, 32, 46, 0) 73.36%,
+      #11202e 93.61%
+    ),
+    linear-gradient(90deg, #11202e -40.75%, rgba(0, 0, 0, 0) 175.27%);
+
+}
+
+.chicken-profile-wrapper .nav-pills .nav-link.active {
+  background-color: transparent;
+  color: #ffffff;
+  font-family: "Roboto";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  padding: 0px;
+}
+.chicken-profile-wrapper .nav-pills .nav-link {
+  color: rgba(255, 255, 255, 0.3);
+  font-family: "Roboto";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  padding: 0px;
+}
+.chicken-profile-wrapper .nav-divider {
+  height: 11px;
+  width: 1px;
+  background: #1283ff;
+  margin: 0px 5px 0px 5px;
+}
+.chicken-profile-wrapper .nav {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px;
+  padding-top: 10px;
+}
+.chicken-profile-wrapper .chicken-profile-n-owner-div {
+  display: flex;
+  justify-content: flex-start;
+  padding: 30px;
+  gap: 20px;
+}
+.chicken-profile-wrapper .chicken-img-div {
+  width: 295px;
+  height: 295px;
+  min-width: 295px;
+  min-height: 295px;
+  border-radius: 12px;
+  position: relative;
+  color: #ffffff;
+  overflow: hidden;
+}
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div {
+  position: absolute;
+  top: 17px;
+  left: 0;
+}
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div .title {
+  padding: 10px;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+  font-family: "Roboto";
+  font-weight: 800;
+  line-height: 16.41px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div .title.barn {
+  background-color: #4fd87e;
+}
+
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div .title.racing-pen {
+  background-color: #FFB018;
+}
+
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div .title.cooldown {
+  background-color: #D84F4F;
+}
+
+
+.chicken-profile-wrapper .chicken-img-div .label-a-div {
+  position: absolute;
+  right: 20px;
+  top: 0;
+  height: 36px;
+  background: #4fd87e;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto";
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 16.41px;
+  letter-spacing: 1px;
+  padding: 0 10px;
+}
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div .gender-info-div {
+  border-radius: 0px 12px 12px 0px;
+  padding: 10px;
+  font-family: "Roboto";
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 16.41px;
+  letter-spacing: 1px;
+  background: #4fd0d8;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 5px;
+  width: fit-content;
+}
+.chicken-profile-wrapper .chicken-img-div .ready-to-race-div .gender-info-div.hen {
+  background-color: #D84FC2;
+}
+
+.chicken-profile-wrapper
+  .chicken-img-div
+  .ready-to-race-div
+  .gender-info-div
+  p {
+  margin-left: 3px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div {
+  flex: 1;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div >* {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-name-div {
+  width: 100%;
+  border: 1px solid #728eac;
+  border-radius: 12px;
+  padding: 10px 26px 10px 26px;
+  background: rgba(22, 36, 49, 0.2);
+  backdrop-filter: blur(5px);
+  min-height: 130px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-name-div p {
+  margin-bottom: 0px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-name-div .chicken-clown-timer {
+  width: fit-content;
+  height: fit-content;
+  padding: 0px 9px 0px 0px;
+  border-radius: 12px;
+  background-color: #1624314D;
+  margin-top: 8px;
+}
+.chicken-profile-wrapper
+  .chicken-name-owner-div
+  .chicken-name-div
+  .chick-title {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chicken-profile-wrapper
+  .chicken-name-owner-div
+  .chicken-name-div
+  .chick-title svg {
+    cursor: pointer;
+  }
+
+.chicken-profile-wrapper
+  .chicken-name-owner-div
+  .chicken-name-div
+  .chick-number {
+  font-family: "Roboto";
+  font-weight: 500;
+  font-size: 42px;
+  line-height: 49.22px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+  word-break: break-all;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-owner-div {
+  width: 100%;
+  border: 1px solid #728eac;
+  border-radius: 12px;
+  padding: 10px 26px 10px 26px;
+  background: rgba(22, 36, 49, 0.2);
+  backdrop-filter: blur(5px);
+  min-height: 135px;
+  margin-top: auto;
+}
+
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-owner-div p {
+  margin-bottom: 0px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-owner-div .owner {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-owner-div a {
+  font-family: "Roboto";
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 37.5px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+  text-decoration: underline;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden !important;
+  text-overflow: ellipsis;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-button-div {
+  margin-top: 10px;
+  width: 100%;
+  height: 40px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-button-div button {
+  width: 100%;
+  height: inherit;
+  border: 4px solid transparent;
+  background: #1283ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a7d1ff;
+  font-family: "Roboto";
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 1px;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-button-div button:hover {
+  background: #459EFF;
+  border: 4px solid #1283FF;
+}
+.chicken-profile-wrapper .chicken-name-owner-div .chicken-button-div button:active {
+  background: #7FBCFF;
+}
+.chicken-profile-wrapper
+  .chicken-name-owner-div
+  .chicken-button-div
+  button
+  span {
+  color: #ffffff;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.chicken-profile-wrapper .career-summary-div {
+  flex: 1;
+  height: 135px;
+  border-radius: 12px;
+  padding: 10px 24px 10px 24px;
+  border: 1px solid #728eac;
+  background: rgba(22, 36, 49, 0.2);
+  backdrop-filter: blur(5px);
+  color: #ffffff;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.chicken-profile-wrapper .career-summary-div .career-summary-header {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+}
+.chicken-profile-wrapper .career-summary-div .summary-comp {
+  width: max-content;
+}
+.chicken-profile-wrapper .summary-comp .summary-comp-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 15px;
+}
+.chicken-profile-wrapper .summary-comp .summary-comp-header p {
+  margin-bottom: 0px;
+  margin-right: 5px;
+}
+.chicken-profile-wrapper .summary-comp .summary-comp-header img {
+  width: 19px;
+}
+.chicken-profile-wrapper .summary-comp .summary-comp-header .summary-title {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+}
+.chicken-profile-wrapper .career-card-conatiner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chicken-profile-wrapper .summary-info-text-div {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+.chicken-profile-wrapper .charts-div .nav-tabs .nav-link {
+  background: transparent;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: "Roboto";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+  margin-right: 20px;
+}
+.chicken-profile-wrapper .charts-div .nav-tabs .nav-link:hover {
+  border: 1px solid transparent;
+}
+
+.chicken-profile-wrapper .charts-div .nav-tabs .nav-link.active {
+  background: #1283ff;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: "Roboto";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 1px;
+  border: none;
+}
+.chicken-profile-wrapper .charts-div .nav-tabs {
+  border: none;
+  margin-bottom: 30px;
+}
+.chicken-profile-wrapper .charts-div {
+  transform: translateY(-80px);
+}
+.chicken-profile-wrapper .charts-div {
+  padding-bottom: 20px;
+  overflow: auto;
+}
+
+.chicken-profile-wrapper .charts-div .charts-content-div {
+  height: max-content;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+.chicken-profile-wrapper
+  .charts-div
+  .charts-content-div
+  .chicken-profile-bargraph,
+.chicken-profile-wrapper
+  .charts-div
+  .charts-content-div
+  .chicken-profile-distanceGraph,
+.chicken-profile-wrapper
+  .charts-div
+  .charts-content-div
+  .chicken-profile-terrainGraph {
+  width: 100%;
+  height: 273px;
+}
+.chicken-profile-wrapper .chicken-card-wrappers {
+  border: 1px solid var(--chicken-card-comp-border);
+  width: 49.19%;
+  height: 351px;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+  background: var(--chicken-profile-bargraph-bg);
+}
+.chicken-profile-wrapper .chicken-card-header {
+  margin-bottom: 10px;
+  margin-left: 4%;
+}
+.chicken-profile-wrapper .chicken-card-header p {
+  margin-bottom: 0px;
+  font-family: "Roboto";
+  font-weight: 600;
+  line-height: 27px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: var(--race-details-text);
+}
+.chicken-profile-modal-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 36px;
+  background-color: var(--track-ownership-bg);
+  color: var(--track-ownership-mobile-header);
+  border: 2.25px solid var(--track-ownership-mobile-header);
+  position: absolute;
+  top: -17px;
+  right: -18px;
+}
+.chicken-profile-modal-close-btn:hover,
+.chicken-profile-modal-close-btn:active {
+  background-color: var(--track-ownership-bg) !important;
+  color: #1283ff;
+}
+.chicken-profile-model .modal-content {
+  border-radius: 20px;
+  border: 1px solid var(--complete-checkout-border);
+  height: 535px;
+  width: 900px;
+  background: var(--track-ownership-bg);
+  padding: 10px;
+}
+.chicken-profile-model .chicken-profile-model {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.chicken-profile-model .modal-dialog {
+  /* border-radius: 20px;
+  border: 10px solid #1283FF;
+  height: 550px !important;
+  width: 900px !important; */
+  max-width: fit-content !important;
+}
+.chicken-profile-model .chicken-modal-hddr-div {
+  width: 100%;
+  text-align: center;
+}
+.chicken-profile-model .chicken-modal-hddr-div p {
+  margin-bottom: 0px;
+}
+.chicken-profile-model .complete-checkout {
+  font-family: "Chyletoon-Condensed";
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 42px;
+  letter-spacing: 1px;
+  color: var(--race-details-text);
+  margin-top: 20px;
+}
+.chicken-profile-model .finalize-purchase {
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 1px;
+  color: var(--race-details-text);
+  margin-top: 20px;
+}
+.chicken-profile-model .you-choosen {
+  margin-bottom: 0px;
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 16px;
+  letter-spacing: 1px;
+  line-height: 24px;
+  color: var(--race-details-text) !important;
+}
+.chicken-profile-model .you-have-choosen-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chicken-profile-model .you-have {
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--race-details-text) !important;
+}
+.chicken-profile-model .you-have span {
+  margin-left: 5px;
+  margin-right: 5px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+.chicken-profile-model .chicken-img-info-div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: var(--checkout-modal-bg);
+  border-radius: 12px;
+}
+.chicken-profile-model .chicken-img-info-div img {
+  width: 128.84px;
+  height: 129px;
+  border-radius: 16px !important;
+  padding: 10px;
+}
+
+.chicken-profile-model .chicken-info-div {
+  border-left: 1px dotted #a0ceff;
+  padding-left: 10px;
+}
+.chicken-profile-model .chicken-info-div p {
+  font-family: "Roboto";
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+  color: var(--race-details-text) !important;
+  margin-bottom: 5px;
+}
+.chicken-profile-model .chicken-info-div img {
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
+}
+.chicken-profile-model .chicken-info-div .chicken-span {
+  font-size: 12px;
+  line-height: 14.06px;
+  color: #4fd0d8;
+}
+.chicken-profile-model .zeros-div {
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  line-height: 21px !important;
+  letter-spacing: 1px;
+}
+.chicken-profile-model .zeros-div span {
+  font-weight: 400 !important;
+  font-size: 12px !important;
+  line-height: 18px !important;
+  letter-spacing: 1px;
+  color: #728eac;
+  margin-left: 5px;
+}
+.chicken-profile-model .lakenvelder-text {
+  font-size: 14px !important;
+}
+.chicken-profile-model .lakenvelder-text span {
+  margin-left: 5px;
+  margin-right: 5px;
+  border-left: 1px solid var(--track-ownership-table-footer-border-color);
+  border-right: 1px solid var(--track-ownership-table-footer-border-color);
+  padding: 5px;
+}
+.chicken-profile-model .free-total-div p {
+  margin-bottom: 0px;
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--race-details-text) !important;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.chicken-profile-model .free-total-div p img {
+  width: 19px !important;
+  height: 19px !important;
+}
+.chicken-profile-model .free-total-div p span {
+  font-weight: 400 !important;
+  margin-left: 5px;
+  margin-right: 5px;
+}
+.chicken-profile-model .free-total-div {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 20px;
+}
+.chicken-profile-model .chicken-profile-buy-btn button {
+  width: 100%;
+  background: #1283ff;
+  border-radius: 12px;
+  padding: 9px 0px 9px 0px;
+  height: 40px;
+  text-align: center;
+  border: none;
+  font-family: "Roboto";
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-top: 35px;
+  border: 1px solid transparent;
+}
+.chicken-profile-model .chicken-profile-buy-btn button:hover {
+  background: #459EFF;
+  border: 1px solid #1283FF;
+}
+.chicken-profile-model .chicken-profile-buy-btn button:active {
+  background: #7FBCFF;
+}
+
+/*/////////////////mobile//////////*/
+
+@media (max-width: 768px) {
+  .chicken-profile-wrapper {
+    background-color: transparent;
+  }
+  .chicken-profile-wrapper .chicken-info {
+    justify-content: center;
+    width: 100%;
+  }
+  .chicken-profile-wrapper .chicken-profile-image-div {
+    background: transparent;
+    height: max-content;
+    position: relative;
+    background-size: 0;
+    padding-bottom: 20px;
+  }
+  .chicken-profile-wrapper .chicken-profile-image-div::before {
+    content: '';
+    width: 100%;
+    height: 120px;
+    background-image: inherit;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    display: none;
+  }
+  .chicken-profile-wrapper .chicken-profile-image-div::after {
+    display: none;
+  }
+  .chicken-profile-wrapper .chicken-name-mob-class {
+    color: var(--race-details-text);
+  }
+  .chicken-profile-wrapper .chicken-profile-n-owner-div {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    /* transform: translateY(-106px); */
+  }
+  .chicken-profile-wrapper .chicken-name-owner-div {
+    width: 100%;
+    margin: 0px;
+  }
+  .chicken-profile-wrapper .chicken-name-owner-div .chicken-name-div {
+    height: max-content;
+    margin-top: 20px;
+    background: transparent;
+  }
+  .chicken-profile-wrapper .chicken-name-owner-div .chicken-owner-div {
+    background: transparent;
+  }
+
+  .chicken-profile-wrapper .career-summary-div {
+    width: 100%;
+    background: transparent;
+  }
+  .chicken-profile-wrapper .chicken-name-owner-div .chicken-button-div {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .chicken-profile-wrapper
+    .chicken-name-owner-div
+    .chicken-name-div
+    .chick-title,
+  .chicken-profile-wrapper .chicken-name-owner-div .chicken-owner-div .owner {
+    font-size: 14px;
+  }
+  .chicken-profile-wrapper
+    .chicken-name-owner-div
+    .chicken-name-div
+    .chick-number,
+  .chicken-profile-wrapper
+    .chicken-name-owner-div
+    .chicken-owner-div
+    .cda-Coop {
+    font-size: 24px;
+    line-height: 28.13px;
+  }
+  .chicken-profile-wrapper .career-summary-div .career-summary-header {
+    font-size: 16px;
+  }
+  .chicken-profile-wrapper .summary-comp .summary-comp-header .summary-title {
+    font-size: 14px;
+  }
+  .chicken-profile-wrapper .summary-info-text-div {
+    font-size: 10px;
+  }
+  .chicken-profile-wrapper .nav-chicken-div {
+    width: 100%;
+    height: 160px;
+  }
+  .chicken-profile-wrapper .charts-div {
+    transform: translateY(0px);
+  }
+  .chicken-profile-wrapper .charts-div .nav-tabs .nav-link {
+    color: var(--race-details-text);
+  }
+  .chicken-profile-wrapper .charts-div .charts-content-div {
+    flex-wrap: nowrap;
+    flex-direction: column;
+    overflow-x: scroll;
+    align-items: flex-start;
+  }
+  .chicken-profile-wrapper .charts-div .charts-content-div::-webkit-scrollbar {
+    display: none;
+  }
+  .chicken-profile-wrapper .chicken-card-wrappers {
+    width: 573px;
+    height: 333px;
+  }
+  .chicken-profile-wrapper .mini-scroll-container {
+    display: block;
+    display: flex;
+    width: 95%;
+    margin: auto;
+    /* margin-bottom: 20px; */
+    transform: translateY(-86px);
+  }
+  .chicken-profile-model .modal-content {
+    width: 95%;
+    margin: auto;
+    height: max-content;
+  }
+  .chicken-profile-modal-close-btn {
+    right: -8px;
+  }
+  .chicken-profile-model .complete-checkout {
+    font-size: 24px;
+    line-height: 24px;
+  }
+  .chicken-profile-model .finalize-purchase {
+    width: 81%;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 16px;
+    text-align: center;
+  }
+  .chicken-profile-model .you-choosen,
+  .you-have {
+    font-size: 12px;
+    margin-bottom: 5px;
+  }
+  .chicken-profile-model .chicken-img-info-div {
+    flex-direction: column;
+    height: 100%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+  }
+  .chicken-profile-model .chicken-info-div p {
+    margin-bottom: 0px;
+  }
+  .chicken-profile-model .chicken-info-div {
+    border-top: 1px dotted #a0ceff;
+    border-left: none;
+    padding-top: 10px;
+  }
+  .chicken-profile-model .chicken-info-div p {
+    font-size: 16px;
+    line-height: 18.5px;
+  }
+  .chicken-profile-model .zeros-div {
+    text-align: center;
+  }
+  .chicken-profile-model .lakenvelder-text {
+    text-align: center;
+    margin-top: 10px;
+  }
+  .chicken-profile-model .free-total-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,109 @@
+.bawk-staking-container {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text);
+}
+
+.bawk-staking-container .bawk-staking-header {
+  width: 100%;
+  max-width: 950px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bawk-staking-container .bawk-staking-title {
+  font-family: "Chyletoon-Condensed";
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 63px;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.bawk-staking-container .bawk-staking-description {
+  font-family: "Roboto";
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 33px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.bawk-staking-container .scroll-wrapper {
+  width: 100%;
+  padding: 0 10px;
+}
+
+.bawk-staking-container .scroll-wrapper .mini-scroll-container {
+  color: var(--text);
+}
+
+.bawk-staking-container .company-select-wrapper {
+  width: 100%;
+  position: -webkit-sticky; /* Safari */
+  position: sticky;
+  top: 0px;
+  padding: 0 6px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+.bawk-staking-container .scroll-wrapper .mini-scroll-container .scroll-thumb::-webkit-scrollbar-track {
+  background-color: #162431;
+}
+
+.bawk-staking-container .company-row {
+  display: flex;
+  margin: 50px 0px;
+  max-width: 1232px;
+  gap: 18px;
+  width: 100%;
+  overflow-x: auto;
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  /* IE and Edge */
+  -ms-overflow-style: none;
+  /* Firefox */
+  scrollbar-width: none;
+}
+
+.bawk-staking-container .company-row::-webkit-scrollbar {
+  display: none;
+}
+
+.bawk-staking-container .company-row .company-col {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 6px;
+}
+
+@media (max-width: 576px) {
+  .bawk-staking-container .bawk-staking-title {
+    font-family: "Chyletoon-Condensed";
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .bawk-staking-container .bawk-staking-description {
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 21px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .bawk-staking-container .company-row {
+    margin: 0px 0px 30px;
+    overflow-x: none;
+  }
+}

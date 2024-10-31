@@ -1,0 +1,394 @@
+.presale-wrapper {
+  background-color: var(--track-ownership-bg);
+  text-align: center;
+}
+.presale-wrapper .chicken-img {
+  width: 693px;
+  height: 711px;
+  margin-bottom: 40px;
+}
+.presale-wrapper .header-class {
+  font-family: "Chyletoon-Condensed";
+  font-size: 68px;
+  color: var(--track-ownership-mobile-header);
+  letter-spacing: 1px;
+  line-height: 68px;
+}
+.presale-wrapper .wallet-addr-div {
+  height: 78px;
+  background-color: var(--table-btn);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: auto;
+  margin-top: 20px;
+  width: 940px;
+}
+.presale-wrapper .wallet-addr {
+  text-decoration: underline;
+  color: var(--text);
+  font-family: "Roboto";
+  font-weight: 400;
+  line-height: 37.5px;
+  font-size: 32px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+.presale-wrapper .presale-dashboard-input-code-div {
+  width: 559px;
+  height: 60px;
+  border: 1px solid transparent;
+  background-color: var(--table-btn);
+  font-size: 22px;
+  color: var(--text);
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.presale-wrapper .presale-dashboard-input-code-div:hover{
+  border: 1px solid #1283FF
+  ;
+}
+.presale-wrapper .input-text {
+  outline: none;
+  width: 294.5px;
+  height: 21px;
+  border: none;
+  background-color: var(--table-btn);
+  font-size: 18px;
+  color: var(--text);
+  border-radius: 12px;
+}
+.presale-wrapper .code-taken-text {
+  margin-bottom: 0px;
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #df8a8a;
+}
+.presale-wrapper .presale-dashboard-input-code-div .twitter-btn {
+  width: 139.33px;
+  height: 36px;
+  border-radius: 6px;
+  padding: 10px;
+  background: #1283ff;
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18.75px;
+  letter-spacing: 1px;
+  border: none;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.presale-wrapper .presale-dashboard-input-code-div .twitter-btn:hover {
+  background: #459eff;
+  border-radius: 4px solid #1283ff;
+}
+
+.presale-wrapper .presale-dashboard-input-code-div .twitter-btn:active {
+  background: #7fbcff;
+}
+
+.presale-wrapper .twitter-btn .twitter-btn-divider {
+  width: 1.39px;
+  background: #fff;
+  height: 25px;
+  border: 13.89px;
+}
+.presale-wrapper .like-retweet-div {
+  width: 244px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.presale-wrapper .like-retweet-div a {
+  text-decoration: underline;
+  color: var(--text);
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+.presale-wrapper .like-retweet-div .like-retweet-divider {
+  width: 2px;
+  height: 36px;
+  border-radius: 20px;
+  background: #fff;
+}
+.presale-wrapper .like-retweet-div input {
+  border: 1px solid red;
+}
+.presale-wrapper .button {
+  width: 559px;
+  height: 60px;
+  background-color: #1283ff;
+  outline: none;
+  border: none;
+  font-family: "Roboto";
+  font-size: 18px;
+  color: #eeeeee;
+  letter-spacing: 1px;
+  border-radius: 12px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: auto;
+}
+.presale-wrapper .button:hover {
+  background: #459eff;
+  border-radius: 4px solid #1283ff;
+}
+.presale-wrapper .button:active {
+  background: #7fbcff;
+}
+.presale-wrapper .confirm-button-div {
+  margin: auto;
+  width: 584px;
+  height: fit-content;
+  text-align: end;
+}
+.presale-wrapper .input-wrapper {
+  /* width: 55%; */
+  width: fit-content;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+.presale-wrapper .input-wrapper label {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.09px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 0px;
+  margin-right: 10px;
+}
+.presale-wrapper .text-div {
+  color: var(--text);
+  font-family: "Roboto";
+  font-size: 22px;
+  text-align: center;
+  line-height: 33px;
+  letter-spacing: 1px;
+  font-weight: 300;
+  width: 806px;
+  margin: auto;
+}
+.presale-wrapper .add-more-nfts {
+  margin-top: 20px;
+}
+.presale-wrapper .buy-text {
+  text-decoration: underline;
+  text-transform: uppercase;
+  font-family: "Roboto";
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 33px;
+  color: var(--text);
+  margin-left: 5px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+.presale-wrapper .wrapper-div {
+  padding: 15px;
+  margin-top: 50px;
+}
+.presale-wrapper .got-invite {
+  margin-top: 70px;
+  margin-bottom: 50px;
+  border: 2px solid #1283ff;
+  border-radius: 20px;
+  padding-bottom: 69px;
+}
+.presale-wrapper .have-invitation-text {
+  width: fit-content;
+  margin: auto;
+  transform: translateY(-33px);
+  padding: 0px 10px 0px 10px;
+  background-color: var(--track-ownership-bg);
+}
+.presale-wrapper .whitelist-steps-text {
+  margin-bottom: 0px;
+  transform: translateY(-33px);
+  font-family: "Roboto";
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 33px;
+  letter-spacing: 1px;
+  color: var(--text);
+}
+.presale-wrapper .already-on-the-list {
+  font-family: "Chyletoon-Condensed";
+  color: var(--track-ownership-mobile-header);
+  font-size: 42px;
+  letter-spacing: 1px;
+  line-height: 42px;
+  margin-top: 30px;
+}
+.presale-wrapper .golden-ticket {
+  margin-bottom: 260px;
+}
+.presale-wrapper .twitter-btn-divider-mob {
+  display: none;
+}
+@media (min-width: 320px) and (max-width: 768px) {
+  .presale-wrapper .chicken-img {
+    width: 300px;
+    height: 309px;
+  }
+  .presale-wrapper .header-div {
+    width: 185px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 10px;
+  }
+  .presale-wrapper .header-class {
+    font-size: 24px;
+    letter-spacing: 1.6px;
+    text-transform: capitalize;
+  }
+  .presale-wrapper .whitelist-steps-text {
+    font-size: 16px;
+    width: 52%;
+    margin: auto;
+    line-height: 24px;
+    transform: translateY(-40px);
+  }
+  .presale-wrapper .presale-dashboard-input-code-div {
+    background: none;
+    /* width: 100%; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    padding-top: 10px;
+  }
+  .presale-wrapper .text-div {
+    font-size: 16px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    line-height: 24px;
+    letter-spacing: 1px;
+    width: 100%;
+    text-align: center;
+  }
+  .presale-wrapper .wallet-addr-div {
+    width: 95%;
+    flex-wrap: wrap;
+  }
+  .presale-wrapper .wallet-addr {
+    width: 77%;
+    font-size: 16px;
+    word-break: break-all;
+    font-weight: 400;
+  }
+  .presale-wrapper .got-invite {
+    width: 95%;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 10px;
+    padding-bottom: 20px;
+  }
+  .presale-wrapper .input-wrapper {
+    /* flex-direction: column; */
+    width: 90%;
+    border-radius: 12px;
+    height: fit-content;
+  }
+  .presale-wrapper .input-text {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+    height: 36px;
+    border-radius: 6px;
+    margin-bottom: 3px;
+    border: 1px solid transparent;
+  }
+  .presale-wrapper .input-text:hover{
+    border:1px solid #1283FF;
+  }
+  .presale-wrapper .button {
+    width: 95%;
+    margin: auto;
+    height: 36px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 16.41px;
+  }
+  .presale-wrapper .wrapper-div {
+    width: 95%;
+    margin: auto;
+  }
+  .presale-wrapper .golden-ticket {
+    margin-bottom: 40px;
+  }
+  .presale-wrapper .buy-text {
+    font-size: 16px;
+  }
+  .presale-wrapper .presale-dashboard-input-code-div .twitter-btn {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+  .presale-wrapper .twitter-btn .twitter-btn-divider {
+    display: none;
+  }
+  .presale-wrapper .presale-dashboard-input-code-div .twitter-btn img {
+    border-radius: 1px solid green;
+  }
+  .presale-wrapper .twitter-icon-div-presale {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .presale-wrapper .twitter-btn-divider-mob {
+    display: block;
+    width: 1.39px;
+    height: 25px;
+    border-radius: 13.89px;
+    background: #fff;
+    margin-right: 10px;
+  }
+  .presale-wrapper .like-retweet-div .like-retweet-divider {
+    display: none;
+  }
+  .presale-wrapper .like-retweet-div {
+    width: 100%;
+    padding: 0px 10px;
+    background: var(--table-btn);
+    border-radius: 6px;
+    border: 1px solid transparent;
+  }
+  .presale-wrapper .like-retweet-div:hover{
+    border: 1px solid #1283FF;
+  }
+  .presale-wrapper .like-retweet-div a {
+    font-size: 14px;
+    line-height: 16.41px;
+  }
+  .presale-wrapper .confirm-button-div {
+    width: 100%;
+    text-align: center;
+  }
+.presale-wrapper .presale-dashboard-input-code-div:hover{
+ border: none;
+}
+}

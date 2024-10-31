@@ -1,0 +1,17 @@
+export const traitLabels = {
+  heritage: 'Heritage',
+  perfection: 'Perfection',
+  talent: 'Talent',
+  stripes: 'Stripes',
+  baseBody: 'Color',
+  beakColor: 'Beak Color',
+  beakAccessory: 'Beak Accessory',
+  combWattleColor: 'Comb & Wattle Color',
+  eyesType: 'Eyes',
+  gender: 'Gender',
+  legs: 'Legs',
+  distancePreference: 'Distance Preference',
+  talentPreference: 'Talent Preference',
+  terrainPreference: 'Terrain Preference',
+  consistency: 'Consistency',
+};

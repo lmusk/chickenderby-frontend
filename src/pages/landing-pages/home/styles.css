@@ -1,0 +1,1182 @@
+.home {
+  background-color: #000;
+  color: white;
+  font-family: 'Roboto';
+}
+
+.home h1 {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 52px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.home h1 span {
+  color: #FE712A;
+  display: block;
+}
+
+.home p {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 35.1px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.home-top {
+  /* aspect-ratio: 1420/764; */
+  background-image: url(../../../assets/images/home/hero.webp);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.home-top >div.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.home-top h1 {
+  text-transform: uppercase;
+}
+
+.home-top-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-top-container .btn-whitepaper {
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 1px;
+  text-align: center;
+  background-color: #FF7129;
+  border-radius: 30px;
+  cursor: pointer;
+  color: #000;
+  width: 183px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.main-container {
+  margin-top: 100px;
+  position: relative;
+}
+
+.main-container h1 {
+  text-align: center;
+}
+
+.home-universe {
+  margin-top: 150px;
+  padding-top: 10px;
+  background-image: url(../../../assets/images/home/world.webp);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  aspect-ratio: 1420/937;
+  position: relative;
+  z-index: 1;
+}
+
+.home-universe::after {
+  content: '';
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  position: absolute;
+  z-index: -1;
+  background: linear-gradient(180deg, #000000 0%, rgba(0, 0, 0, 0) 100%),
+linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.9) 100%);
+}
+
+.home-universe .chickens-img {
+  max-width: 700px;
+  width: 100%;
+  display: block;
+  margin: auto;
+  margin-top: 22px;
+}
+
+.universe-stats {
+  margin-top: 70px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  gap: 39px;
+}
+
+.universe-stats .universe-item {
+  text-align: center;
+}
+
+.universe-stats .universe-item .universe-value {
+  font-family: Roboto;
+  font-size: 45px;
+  font-weight: 900;
+  line-height: 67.5px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #52F474;
+}
+
+.universe-stats .universe-item .universe-label {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.home-popular {
+  background-image: url(../../../assets//images/home/fly.webp);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+  aspect-ratio: 1420/718;
+}
+
+.home-popular h1 {
+  text-align: left;
+}
+
+.home-popular-rates {
+  padding-top: 85px;
+}
+
+.home-popular-rates .home-popular-rate .home-popular-rate-bar {
+  width: 100%;
+  height: 21px;
+  background-color: #FE712A;
+  margin-bottom: 25px;
+}
+
+.home-popular-rates .home-popular-rate .home-popular-label {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.home-popular-rates .home-popular-rate .home-popular-percent {
+  font-family: Roboto;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 36px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #FE712A;
+}
+
+.token-info-cards {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.token-info-cards >div {
+  flex: 1;
+}
+
+.token-info-cards img {
+    width: 100%;
+}
+
+.token-contract {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.token-contract svg {
+  cursor: pointer;
+}
+
+.token-contract .token-contract-address {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 61.6px;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #52F474;
+  overflow: hidden;
+}
+
+
+.token-contract-label {
+  font-size: 36px;
+  font-weight: 300;
+  line-height: 54px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.earn-presale img {
+  margin: auto;
+  display: block;
+  max-width: 730px;
+  width: 100%;
+}
+
+.earn-presale p {
+  font-size: 21px;
+  font-weight: 300;
+  max-width: 638px;
+  width: 100%;
+  margin: auto;
+  display: block;
+  text-align: center;
+}
+
+.staking-works {
+  background-image: url(../../../assets//images/home/simon.webp);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100%;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.staking-works::after {
+  content: '';
+  width: 100%;
+  aspect-ratio: 1420/720;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, #000000 0%, rgba(0, 0, 0, 0) 50%),
+linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+  z-index: -1;
+}
+
+.staking-works-cards {
+  display: flex;
+  justify-content: center;
+  gap: 21px;
+  margin-top: 50px;
+}
+
+.staking-works-cards .staking-works-card {
+  background-color: #3C3C3C;
+  border-radius: 20px;
+  padding: 35px;
+  flex: 1;
+}
+
+.staking-works-cards .staking-works-card .card-icons {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.staking-works-cards .staking-works-card .card-icons .number {
+  width: 70px;
+}
+
+.staking-works-cards .staking-works-card .card-icons .icon {
+  height: 95px;
+}
+
+.staking-works-cards .staking-works-card p {
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 29.4px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.bawk-utils {
+  margin: auto;
+  margin-top: 145px;
+  display: block;
+  max-width: 1050px;
+}
+
+.bawk-utils-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.bawk-utils-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bawk-utils-items .bawk-utils-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.bawk-utils-items .bawk-utils-item p {
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.bawk-utils-items .bawk-utils-item img {
+  width: 30px;
+}
+
+.our-studio {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.our-studio img {
+  height: 320px;
+}
+
+.our-studio p {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 27.3px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.our-story {
+  padding: 50px 0;
+}
+
+.our-story-container {
+  display: flex;
+  gap: 114px;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.our-story-container ul li {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 27.3px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.our-story-container ul li:last-child {
+  margin-bottom: 0px;
+}
+
+.our-story-container ul li::marker {
+  color: #FF7129;
+}
+
+.our-story-container img {
+  max-width: 500px;
+  width: 100%;
+}
+
+.new-game {
+  background-image: url(../../../assets//images/home/hero2.png);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100%;
+  position: relative;
+  aspect-ratio: 1418 / 811;
+}
+
+.new-game p {
+  max-width: 698px;
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 27.3px;
+  letter-spacing: 1px;
+  text-align: center;
+  display: block;
+  margin: auto;
+  margin-top: 50px;
+}
+
+.core-values-container {
+  padding: 50px 0;
+}
+
+.core-values {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.core-value {
+  max-width: 350px;
+  flex: 1;
+}
+
+.core-value h5 {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: left;
+  color: #FF7129;
+}
+
+.core-value p {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.game-background-container {
+  background-image: url(../../../assets/images/home/banner.webp);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  padding: 79px 20px;
+}
+
+.game-background-container p {
+  max-width: 754px;
+  display: block;
+  margin: auto;
+}
+
+.screenshots {
+  position: relative;
+}
+
+.screenshots .slick-slider {
+  margin-top: 50px;
+}
+
+.screenshots .slick-slider .slick-slide > div {
+  aspect-ratio: 334 / 233;
+  margin: 10px;
+}
+
+.screenshots .slick-slider .slick-slide > div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.screenshots .slick-slider .custom-arrow-icon {
+  width: 100%;
+}
+
+.screenshots .slick-slider .slick-list {
+  margin: 0 60px;
+}
+
+.screenshots .slick-slider .slick-prev:before,
+.screenshots .slick-slider .slick-next:before {
+  display: none;
+}
+
+.screenshots .slick-slider .slick-prev {
+  left: 0;
+}
+
+.screenshots .slick-slider .slick-next {
+  right: 0;
+}
+
+.screenshots .slick-slider .slick-prev,
+.screenshots .slick-slider .slick-next {
+  width: 47px;
+  height: 47px;
+}
+
+.how-to-buy-container {
+  position: relative;
+  z-index: 1;
+}
+
+.how-to-buy-container::after {
+  width: 100%;
+  aspect-ratio: 1420 / 908;
+  background-image: url(../../../assets//images/home/hero3.webp);
+  background-size: 100%;
+  max-height: 908px;
+  background-repeat: no-repeat;
+  background-position: top center;
+  position: absolute;
+  content: '';
+  z-index: -1;
+  bottom: 0;
+}
+
+.how-to-buy .buy-steps {
+  display: flex;
+  margin-top: 50px;
+}
+
+.how-to-buy .buy-steps .steppers {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 58px 0;
+}
+
+.how-to-buy .buy-steps .steppers .step {
+  background-color: #3C3C3C;
+  padding: 28px 40px;
+  border-radius: 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.how-to-buy .buy-steps .steppers .step.left {
+  margin-right: 100px;
+}
+
+.how-to-buy .buy-steps .steppers .step.right {
+  margin-left: 100px;
+}
+
+.how-to-buy .buy-steps .steppers .step p {
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.how-to-buy .buy-steps .steppers .step.left::before,
+.how-to-buy .buy-steps .steppers .step.right::before {
+  content: '';
+  width: 100px;
+  height: 2px;
+  background-color: #3C3C3C;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.how-to-buy .buy-steps .steppers .step.left::before {
+  right: -100px;
+}
+
+.how-to-buy .buy-steps .steppers .step.right::before {
+  left: -100px;
+}
+
+.how-to-buy .buy-steps .steppers .step.left::after,
+.how-to-buy .buy-steps .steppers .step.right::after {
+  content: '';
+  width: 18px;
+  height: 18px;
+  background-color: #000000;
+  border: 2px solid #3B3B3A;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.how-to-buy .buy-steps .steppers .step.left::after {
+  right: -109px;
+}
+
+.how-to-buy .buy-steps .steppers .step.right::after {
+  left: -109px;
+}
+
+.how-to-buy .buy-steps .steppers .step .step-number {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #52F474;
+  background-color: #3C3C3C;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.how-to-buy .buy-steps .steppers .step.left .step-number {
+  right: -60px;
+}
+
+.how-to-buy .buy-steps .steppers .step.right .step-number {
+  left: -60px;
+}
+
+
+.how-to-buy .buy-steps .steppers .step .step-number p {
+  font-family: Roboto;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+.how-to-buy .buy-steps .steppers .step .step-number h5 {
+  font-family: Roboto;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.how-to-buy .buy-steps .steppers-line {
+  width: 2px;
+  height: inherit;
+  background-color: #3C3C3C;
+  position: relative;
+}
+
+.how-to-buy .buy-steps .steppers-line::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  background-color: #3C3C3C;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.how-to-buy .buy-steps .steppers-line::after {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  background-color: #3C3C3C;
+  right: 50%;
+  transform: translateX(50%);
+}
+
+.join-presale {
+  width: 100%;
+  aspect-ratio: 1420 / 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.join-presale h1 {
+  margin-top: 100px;
+}
+
+.join-presale p {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-family: Roboto;
+  font-size: 31px;
+  font-weight: 400;
+  line-height: 46.5px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.join-presale .join-btn {
+  padding: 10px 70px;
+  border-radius: 50px;
+  background-color: #52F474;
+  box-shadow: 0px 0px 12.2px 0px #459EFF8A;
+  font-family: Roboto;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 42px;
+  letter-spacing: 1px;
+  text-align: left;
+  color: #000;
+}
+
+.home-footer-container {
+  padding: 56px 0;
+  min-height: 336px;
+}
+
+.home-footer {
+  display: flex;
+}
+
+.home-footer .social-media,
+.home-footer .faq {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.home-footer .faq {
+  margin-left: 10vw;
+}
+
+.home-footer h5 {
+  color: #FF7129;
+  font-family: Roboto;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 31.5px;
+  letter-spacing: 1px;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.home-footer p,
+.home-footer a {
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+.home-footer a {
+  cursor: pointer;
+}
+
+.home-footer p {
+  max-width: 398px;
+}
+
+.home-footer .social-icons {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home-footer .custom-accordion .accordion-icon {
+  display: none;
+}
+.home-footer .custom-accordion .card-header {
+  padding: 0;
+}
+
+.home-footer .custom-accordion .card-body {
+  padding: 10px;
+}
+
+.home-footer .custom-accordion .card-header,
+.home-footer .custom-accordion .card-body {
+  background-color: #000;
+  border: 0 !important;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+@media (max-width: 1024px) {
+  .home-top-container {
+    margin-top: 40vw;
+    flex-direction: column;
+  }
+
+  .home-top-container h1,
+  .home-top-container p {
+    text-align: center;
+  }
+
+  .universe-stats .universe-item .universe-value {
+    font-family: Roboto;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 36px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .universe-stats .universe-item .universe-label {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-top-container {
+    margin-top: 70vw;
+    gap: 47px;
+  }
+
+  .home-top {
+    background-size: 800px auto;
+  }
+  .home h1 {
+    margin-bottom: 0;
+    font-family: Roboto;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28.8px;
+    letter-spacing: 1px;
+    text-align: center;
+
+  }
+
+  .home p {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .home-top h1 {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 51px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .home-top p {
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18.2px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .main-container {
+    margin-top: 50px;
+  }
+
+
+  .home-universe {
+    margin-top: 100px;
+  }
+
+
+  .universe-stats {
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 20px;
+  }
+
+  .home-popular-rates {
+    padding-top: 50px;
+  }
+
+  .home-popular-rates .home-popular-rate .home-popular-label {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .home-popular-rates .home-popular-rate .home-popular-percent {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .home-popular-rates .home-popular-rate:nth-child(1) {
+    width: 50% !important;
+  }
+
+  .home-popular-rates .home-popular-rate:nth-child(2) {
+    width: 65% !important;
+  }
+
+  .home-popular-rates .home-popular-rate:nth-child(3) {
+    width: 49% !important;
+  }
+
+  .home-popular-rates .home-popular-rate:nth-child(4) {
+    width: 41% !important;
+  }
+
+  .token-info-cards {
+    flex-direction: column;
+    margin-top: 30px;
+    gap: 30px;
+  }
+
+  .token-info-cards img {
+    width: 100%;
+  }
+
+  .token-contract .token-contract-address {
+    font-family: Roboto;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 26.4px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .token-contract svg {
+    width: 30px;
+  }
+
+  .token-contract a svg {
+    width: 25px;
+  }
+
+  .token-contract-label {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .earn-presale {
+    margin-top: 110px;
+  }
+
+  .earn-presale p {
+    font-size: 16px;
+    font-weight: 300 !important;
+    padding: 0 20px;
+    bottom: 20px;
+  }
+
+  .staking-works-cards {
+    margin-top: 30px;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .staking-works-cards .staking-works-card {
+    display: flex;
+    gap: 20px;
+  }
+
+  .staking-works-cards .staking-works-card .card-icons .icon {
+    display: none;
+  }
+
+  .bawk-utils {
+    margin-top: 85px;
+  }
+
+  .bawk-utils-container {
+    margin-top: 30px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bawk-utils-container img {
+    width: 80%;
+  }
+
+  .staking-works {
+    background-size: auto 50%;
+  }
+
+  .staking-works::after {
+    aspect-ratio: unset;
+    height: 50%;
+  }
+
+  .bawk-utils-items .bawk-utils-item p {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .our-studio {
+    flex-direction: column;
+  }
+
+  .our-studio img {
+    width: 80%;
+    height: auto;
+  }
+
+  .our-studio img:last-child {
+    display: none;
+  }
+
+  .our-studio p {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .our-story-container {
+    flex-direction: column-reverse;
+    gap: 40px;
+  }
+
+  .our-story-container ul {
+    padding-left: 20px;
+  }
+
+  .our-story-container ul li {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20.8px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .core-values {
+    margin-top: 40px;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .core-value h5 {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .core-value p {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .game-background-container {
+    padding: 41px 21px;
+  }
+
+  .how-to-buy .buy-steps .steppers {
+    gap: 75px;
+  }
+
+  .how-to-buy .buy-steps .steppers .step.left {
+    margin-right: 0px;
+  }
+
+  .how-to-buy .buy-steps .steppers .step.right {
+    margin-left: 0px;
+  }
+
+  .how-to-buy .buy-steps .steppers .step {
+    padding: 42px 14px;
+  }
+
+  .how-to-buy .buy-steps .steppers .step::before,
+  .how-to-buy .buy-steps .steppers .step::after {
+    display: none;
+  }
+
+  .how-to-buy .buy-steps .steppers .step .step-number {
+    right: inherit !important;
+    left: 50% !important;
+    transform: translateX(-50%);
+    top: -50px;
+  }
+
+  .how-to-buy .buy-steps .steppers .step p {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .join-presale {
+    margin-top: 150px;
+    padding-bottom: 170px;
+  }
+
+  .join-presale .join-btn {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 10px 71px;
+    width: 100%;
+  }
+
+  .new-game {
+    padding-bottom: 380px;
+    aspect-ratio: unset;
+    background-size: cover;
+  }
+
+  .how-to-buy-container::after {
+    aspect-ratio: unset;
+    height: 908px;
+    background-size: auto 100%;
+    background-position: 65% 0;
+  }
+
+  .home-footer {
+    flex-direction: column-reverse;
+    gap: 56px;
+  }
+
+  .home-footer .faq {
+    margin-left: 0;
+  }
+}

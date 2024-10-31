@@ -1,0 +1,193 @@
+
+.pre-registration-land-home {
+  flex: 1;
+  /* background-color: white; */
+  font-family: "Chyletoon-Condensed";
+}
+
+.pre-registration-land-home .pre-registration-land-home-wrap {
+  padding: 50px 0;
+  width: 100%;
+  height: 100%;
+  /* background: linear-gradient(180deg, var(--line-gradient-1) 0%, var(--line-gradient-2) 100%); */
+  background: var(--table);
+}
+
+.pre-registration-land-home h1 {
+  position: relative;
+  font-family: 'Chyletoon-Condensed';
+  color: var(--text-blue);
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.pre-registration-land-home h3 {
+  position: relative;
+  font-family: 'Roboto';
+  font-weight: 300;
+  color: var(--text-blue);
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.pre-registration-land-home p {
+  line-height: 28px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: var(--text);
+}
+
+.pre-registration-land-home a {
+  color: var(--text-blue);
+}
+
+.pre-registration-land-home .land-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.pre-registration-land-home .small-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.pre-registration-land-home .land-benefits .land-benefits-item {
+  width: 100%;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  color: var(--text);
+  background: var(--modal);
+  border-radius: 10px;
+  padding: 26px 30px;
+  box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  text-align: center;
+}
+
+.pre-registration-land-home .land-benefits .land-benefits-item img {
+  width: 48px;
+}
+
+.pre-registration-land-home .pre-registration-form {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.08);
+  margin: 50px 0;
+}
+
+.pre-registration-land-home .pre-registration-form .pre-registration-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--coin-mint-bottom-bg);
+  padding: 30px 50px;
+}
+
+.pre-registration-land-home .pre-registration-form .pre-registration-bottom p {
+  color: var(--text-blue-light);
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  opacity: 0.5;
+}
+
+.pre-registration-land-home .pre-registration-form .pre-registration-bottom .input-label {
+  font-family: 'Montserrat-Medium';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  color: var(--text-blue-light);
+  text-align: left;
+  width: 100%;
+  text-transform: uppercase;
+}
+
+.pre-registration-land-home .pre-registration-form .input-wrap {
+  max-width: unset;
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  border: 2px solid var(--coin-mint-switch-active);
+  background: var(--coin-mint-top-bg);
+  box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.25) inset;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+}
+
+.pre-registration-land-home .pre-registration-form input {
+  text-align: left;
+}
+
+.pre-registration-land-home .pre-registration-form .register-btn {
+  width: 100%;
+  height: 60px;
+  background-color: #599EF8;
+  color: #FFF;
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.pre-register-btn.disabled {
+  opacity: .65;
+  pointer-events: none;
+}
+
+.pre-registration-land-home .loot-img {
+  max-width: 200px;
+  width: 100%;
+  margin: auto;
+  display: block;
+}
+
+.pre-registration-land-home .pre-register-btn {
+  background: #449EFF !important;
+  border-radius: 7px;
+  padding: 10px 50px !important;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  color: #fff !important;
+  margin: 0 10px;
+  cursor: pointer;
+  margin: auto;
+  display: block;
+  width: fit-content;
+}
+
+
+@media (max-width: 576px) {
+  .pre-registration-land-home p,
+  .pre-registration-land-home .land-benefits .land-benefits-item {
+    font-weight: bolder;
+  }
+
+}

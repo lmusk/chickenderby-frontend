@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Chicken Derby - Digital Chicken Races</title>
+
+    <!-- Application/LD+JSON -->
+    <script type=application/ld+json>
+      {
+        "@context":"http:\/\/schema.org",
+        "@type":"WebSite",
+        "@id":"#website",
+        "url":"https:\/\/www.chickenderby.com/\/",
+        "name":"www.chickenderby.com"
+      }
+    </script>
+    <script type=application/ld+json>
+      {
+        "@context":"http:\/\/schema.org",
+        "@type":"Organization",
+        "url":"https:\/\/www.chickenderby.com\/",
+        "@id":"#organization",
+        "name":"Chicken Derby",
+        "logo":"https:\/\/www.chickenderby.com\/banner.png"
+      }
+    </script>
+
+    <!-- RESOURCE HINTS -->
+    <link rel="preconnect" href="https://images.chickenderby.com" />
+    <link rel="dns-prefetch" href="https://images.chickenderby.com" />
+    <link rel="preconnect" href="https://videos.chickenderby.com" />
+    <link rel="dns-prefetch" href="https://videos.chickenderby.com" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Chicken Derby - Digital Chicken Races">
+    <meta name="twitter:domain" content="chickenderby.com">
+    <meta name="twitter:image" content="https://beta.chickenderby.com/banner.png">
+    <meta property="twitter:url" content="https://www.chickenderby.com/">
+
+    <!-- Facebook -->
+    <meta property="og:title" content="Chicken Derby - Digital Chicken Races">
+    <meta property="og:site_name" content="Chicken Derby - Digital Chicken Races">
+    <meta property="og:url" content="https://www.chickenderby.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://beta.chickenderby.com/banner.png">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="%PUBLIC_URL%/favicon-16x16.png">
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- General -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="language" content="en" />
+    <meta name="hostname" content="www.chickenderby.com" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=%REACT_APP_GTAG_ID%"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', "%REACT_APP_GTAG_ID%");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Scripts -->
+    <script src="%PUBLIC_URL%/libs/webfont.js"></script>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=%REACT_APP_GTAG_ID%"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div id="root"></div>
+    <div id="chicken-game"></div>
+  </body>
+</html>

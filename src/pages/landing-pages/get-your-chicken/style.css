@@ -1,0 +1,77 @@
+
+.get-your-chicken {
+  flex: 1;
+  background-color: white;
+  font-family: "Chyletoon-Condensed";
+}
+
+.get-your-chicken .get-your-chicken-wrap {
+  padding: 50px 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, var(--line-gradient-1) 0%, var(--line-gradient-2) 100%);
+}
+
+.get-your-chicken h1 {
+  position: relative;
+  font-family: 'Chyletoon-Condensed';
+  color: var(--text-blue);
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.get-your-chicken p {
+  line-height: 28px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: var(--text);
+}
+
+.get-your-chicken .link {
+  text-decoration: underline;
+}
+
+.get-your-chicken .explore_btn {
+  background: #449EFF !important;
+  border-radius: 7px;
+  padding: 10px 50px !important;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  color: #fff !important;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.get-your-chicken .logo {
+  max-width: 287px;
+  margin-bottom: 40px;
+}
+
+.get-your-chicken .steps-container {
+  position: relative;
+}
+
+.get-your-chicken .steps-container .get-your-chicken-img {
+  position: absolute;
+  max-width: 360px;
+}
+
+.get-your-chicken .steps-container .get-your-chicken-img.left {
+  left: -250px;
+}
+
+.get-your-chicken .steps-container .get-your-chicken-img.right {
+  right: -250px;
+}
+
+@media (max-width: 576px) {
+  .get-your-chicken p {
+    font-weight: bolder;
+  }
+}

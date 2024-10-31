@@ -1,0 +1,15 @@
+.bloddline-tab-wrapper{
+  overflow: hidden;
+  height: 600px;
+  margin-top: 40px;
+  background: var(--races-tab-bg);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 32px;
+  border: 1px solid var(--chicken-card-comp-border);
+  border-radius: 12px;
+}

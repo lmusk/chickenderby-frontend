@@ -1,0 +1,348 @@
+.coin-mint-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.coin-mint-container .title {
+  font-family: 'Chyletoon-Condensed';
+  color: var(--text-blue);
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.coin-mint {
+  max-width: 500px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #121D27B2;
+  padding: 20px;
+  margin-bottom: -50px;
+}
+
+.coin-mint-top {
+  /* background: var(--coin-mint-top-bg); */
+  background-size: cover;
+  background-position: bottom left;
+}
+
+.progress-bar-container {
+  padding: 0 20px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 12.2px 0px #459EFF8A;
+  border: 2px solid transparent;
+  background-color: #162431;
+  height: 47px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+}
+
+.progress-bar-loading {
+  margin: 22px auto 0;
+  display: block;
+  max-width: 500px;
+}
+
+.progress-bar {
+  background: #52F474;
+  border-right: 1px solid transparent;
+  box-shadow: 0px 2px 0px 0px rgba(255, 255, 255, 0.30) inset;
+  height: 100%;
+  position: absolute;
+  z-index: 2;
+  left: 0;
+}
+
+.progress-bar-container .percent {
+  padding: 3px 10px;
+  border-radius: 30px;
+  background: #11202E99;
+  border: 0.5px solid #728EAC;
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  z-index: 3;
+  margin: 0;
+}
+
+.progress-bar-container .next-stage {
+  padding: 3px 10px;
+  border-radius: 30px;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  z-index: 3;
+  margin: 0;
+}
+
+.progress-bar-bottom {
+  max-width: 500px;
+  margin: 8px auto 0;
+}
+
+.progress-bar-bottom .raised {
+  color: #52F474;
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  margin-bottom: 0;
+}
+
+.progress-bar-bottom .deposits {
+  color: #52F474;
+  text-align: right;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  margin-bottom: 0;
+}
+
+.coin-mint-top .balance {
+  color: var(--text-blue-light);
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+}
+
+.currency-switch {
+  border-radius: 12px;
+  background-color: #2A353F99;
+  height: 43px;
+  width: 100%;
+  display: flex;
+  margin: 13px auto 18px;
+  overflow: hidden;
+}
+
+.currency-switch-loading {
+  display: block;
+  margin: 13px auto 18px;
+}
+
+.switch-item {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-blue-light);
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 20px;
+  font-style: normal;
+  line-height: normal;
+}
+
+.switch-item.selected {
+  background-color: #1283FF;
+  color: white;
+  border-radius: 12px;
+}
+
+.coin-mint-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sale-info .input-label, .how-to-buy {
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  color: var(--text-blue-light);
+}
+
+.sale-info .input-label {
+  color: var(--text-blue-light);
+}
+
+.sale-info .coin-price {
+  color: var(--text-blue-light);
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+
+@media (max-width: 576px) {
+  .input-container .input-wrap:first-child {
+    margin-right: 10px;
+  }
+  .progress-bar-container .next-stage {
+    font-size: 16px;
+  }
+}
+
+.input-wrap {
+  background-color: #11202E;
+  width: 100%;
+  border-radius: 12px;
+  background: #11202E;
+  align-items: flex-end;
+  padding: 20px 25px 20px 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.input-wrap .input-label {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 24.61px;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.input-wrap .coin-unit {
+  color: var(--text);
+  text-align: right;
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 18px;
+  font-style: normal;
+  line-height: normal;
+}
+
+.input-wrap .max {
+  color: #1283FF;
+  text-align: right;
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 18px;
+  font-style: normal;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.input-wrap input {
+  color: var(--text);
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 49.22px;
+  letter-spacing: 1px;
+  text-align: left;
+  background: transparent;
+  width: 100%;
+  outline: 0;
+  border: 0;
+  margin-right: 4px;
+  max-width: 200px;
+}
+
+.input-wrap .balance {
+  display: flex;
+  gap: 7px;
+  font-size: 18px;
+  align-items: center;
+}
+
+.mint-btn {
+  width: 100%;
+  height: 53px;
+  margin-top: 20px;
+  background-color: #FF7129;
+  color: #000;
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 20px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mint-btn.disabled {
+  opacity: .65;
+  pointer-events: none;
+}
+
+.not-enough {
+  color: red;
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 16px;
+  font-style: normal;
+  line-height: normal;
+  margin-top: 16px;
+}
+
+/* Hide arrows */
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+@media only screen and (max-width: 767px) {
+  .currency-switch {
+    margin-top: 20px;
+  }
+
+  .sale-info {
+    margin-bottom: 10px;
+  }
+
+  .input-container {
+    max-width: unset;
+  }
+
+  .input-container .input-wrap:first-child {
+    margin-right: 0;
+  }
+
+  .input-wrap {
+    max-width: unset;
+    width: 100%;
+  }
+}
+
+.coin-sale-logo {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}

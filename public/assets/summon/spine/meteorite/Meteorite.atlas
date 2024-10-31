@@ -1,0 +1,20 @@
+Meteorite.png
+size:1729,1247
+filter:Linear,Linear
+pma:true
+scale:0.8
+effects/Meteorite/Meteorite 1
+bounds:2,250,1575,239
+offsets:150,625,1725,864
+effects/Meteorite/Meteorite 2
+bounds:2,1002,1725,243
+offsets:0,621,1725,864
+effects/Meteorite/Meteorite 3
+bounds:2,748,1628,252
+offsets:66,612,1725,864
+effects/Meteorite/Meteorite 4
+bounds:2,491,1616,255
+offsets:68,609,1725,864
+effects/Meteorite/Meteorite 5
+bounds:2,2,1555,246
+offsets:70,618,1725,864
