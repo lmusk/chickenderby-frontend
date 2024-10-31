@@ -106,8 +106,8 @@
     },
     "scripts": {
         "git-info": "node src/gitInfo.js",
-        "start": "yarn run git-info && react-scripts --openssl-legacy-provider start",
-        "build": "yarn run git-info && react-scripts --openssl-legacy-provider build",
+        "start": "yarn run git-info && react-scripts start",
+        "build": "yarn run git-info && react-scripts build",
         "test": "yarn run git-info && react-scripts test",
         "eject": "yarn run git-info && react-scripts eject",
         "lint": "eslint . --ext .ts,.tsx",
